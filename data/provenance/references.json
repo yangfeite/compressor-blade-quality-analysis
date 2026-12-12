@@ -1,0 +1,121 @@
+[
+  {
+    "doi": "10.1038/s41597-026-06846-8",
+    "title": "A dataset of measured machining deviations of compressor rotor blades",
+    "authors": [
+      "Limin Gao",
+      "Yue Dan",
+      "Haohao Wang",
+      "Ruiyu Li",
+      "Guang Yang"
+    ],
+    "journal": "Scientific Data",
+    "published": {
+      "date-parts": [
+        [
+          2026,
+          2,
+          16
+        ]
+      ]
+    },
+    "volume": "13",
+    "issue": "1",
+    "page": null,
+    "article_number": "462",
+    "url": "https://doi.org/10.1038/s41597-026-06846-8"
+  },
+  {
+    "doi": "10.1115/1.4066183",
+    "title": "Exploratory Factor Analysis for Machining Error Data of Compressor Blades Based on Dimensionality-Reduced Statistical Analysis Method",
+    "authors": [
+      "Lingsong Fan",
+      "Yubin Ren",
+      "Miaolong Tan",
+      "Baohai Wu",
+      "Limin Gao"
+    ],
+    "journal": "Journal of Manufacturing Science and Engineering",
+    "published": {
+      "date-parts": [
+        [
+          2024,
+          8,
+          29
+        ]
+      ]
+    },
+    "volume": "146",
+    "issue": "10",
+    "page": null,
+    "article_number": "101007",
+    "url": "https://doi.org/10.1115/1.4066183"
+  },
+  {
+    "doi": "10.1098/rsta.2015.0202",
+    "title": "Principal component analysis: a review and recent developments",
+    "authors": [
+      "Ian T. Jolliffe",
+      "Jorge Cadima"
+    ],
+    "journal": "Philosophical Transactions of the Royal Society A: Mathematical, Physical and Engineering Sciences",
+    "published": {
+      "date-parts": [
+        [
+          2016,
+          4,
+          13
+        ]
+      ]
+    },
+    "volume": "374",
+    "issue": "2065",
+    "page": "20150202",
+    "article_number": null,
+    "url": "https://doi.org/10.1098/rsta.2015.0202"
+  },
+  {
+    "doi": "10.1198/016214502760047131",
+    "title": "Model-Based Clustering, Discriminant Analysis, and Density Estimation",
+    "authors": [
+      "Chris Fraley",
+      "Adrian E Raftery"
+    ],
+    "journal": "Journal of the American Statistical Association",
+    "published": {
+      "date-parts": [
+        [
+          2002,
+          6
+        ]
+      ]
+    },
+    "volume": "97",
+    "issue": "458",
+    "page": "611-631",
+    "article_number": null,
+    "url": "https://doi.org/10.1198/016214502760047131"
+  },
+  {
+    "doi": "10.1214/aos/1176344136",
+    "title": "Estimating the Dimension of a Model",
+    "authors": [
+      "Gideon Schwarz"
+    ],
+    "journal": "The Annals of Statistics",
+    "published": {
+      "date-parts": [
+        [
+          1978,
+          3,
+          1
+        ]
+      ]
+    },
+    "volume": "6",
+    "issue": "2",
+    "page": "461-464",
+    "article_number": null,
+    "url": "https://doi.org/10.1214/aos/1176344136"
+  }
+]

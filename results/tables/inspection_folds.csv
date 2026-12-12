@@ -1,0 +1,991 @@
+﻿scenario,budget,policy,repeat,fold,train_n,test_n,sections,total_possible_subsets,test_mean_gap,test_peak_hit
+repeated,3,equidistant,1,1,80,20,H1 H7 H13,286,0.0699428205128,0.15
+repeated,3,pca_leverage,1,1,80,20,H7 H8 H9,286,0.0622038461538,0.25
+repeated,3,section_q95,1,1,80,20,H1 H5 H8,286,0.0442907692308,0.35
+repeated,3,peak_frequency,1,1,80,20,H1 H8 H12,286,0.0470274358974,0.2
+repeated,3,optimized_endpoints,1,1,80,20,H1 H8 H13,286,0.0496457692308,0.2
+repeated,3,optimized,1,1,80,20,H1 H8 H12,286,0.0470274358974,0.2
+without_sample5,3,equidistant,1,1,79,20,H1 H7 H13,286,0.0699428205128,0.15
+without_sample5,3,pca_leverage,1,1,79,20,H7 H8 H9,286,0.0622038461538,0.25
+without_sample5,3,section_q95,1,1,79,20,H1 H5 H8,286,0.0442907692308,0.35
+without_sample5,3,peak_frequency,1,1,79,20,H1 H8 H12,286,0.0470274358974,0.2
+without_sample5,3,optimized_endpoints,1,1,79,20,H1 H8 H13,286,0.0496457692308,0.2
+without_sample5,3,optimized,1,1,79,20,H1 H8 H12,286,0.0470274358974,0.2
+repeated,3,equidistant,1,2,80,20,H1 H7 H13,286,0.0713785897436,0.15
+repeated,3,pca_leverage,1,2,80,20,H7 H9 H10,286,0.0934544871795,0.1
+repeated,3,section_q95,1,2,80,20,H1 H5 H8,286,0.0258937179487,0.45
+repeated,3,peak_frequency,1,2,80,20,H1 H5 H8,286,0.0258937179487,0.45
+repeated,3,optimized_endpoints,1,2,80,20,H1 H8 H13,286,0.0270770512821,0.45
+repeated,3,optimized,1,2,80,20,H1 H8 H12,286,0.0137487179487,0.7
+without_sample5,3,equidistant,1,2,80,19,H1 H7 H13,286,0.0751353576248,0.105263157895
+without_sample5,3,pca_leverage,1,2,80,19,H7 H9 H10,286,0.0696889338731,0.105263157895
+without_sample5,3,section_q95,1,2,80,19,H1 H5 H8,286,0.0272565452092,0.421052631579
+without_sample5,3,peak_frequency,1,2,80,19,H1 H5 H8,286,0.0272565452092,0.421052631579
+without_sample5,3,optimized_endpoints,1,2,80,19,H1 H8 H13,286,0.0285021592443,0.421052631579
+without_sample5,3,optimized,1,2,80,19,H1 H8 H12,286,0.0144723346829,0.684210526316
+repeated,3,equidistant,1,3,80,20,H1 H7 H13,286,0.0439206410256,0.35
+repeated,3,pca_leverage,1,3,80,20,H7 H9 H10,286,0.0877174358974,0.15
+repeated,3,section_q95,1,3,80,20,H1 H5 H8,286,0.0279166666667,0.5
+repeated,3,peak_frequency,1,3,80,20,H1 H5 H8,286,0.0279166666667,0.5
+repeated,3,optimized_endpoints,1,3,80,20,H1 H8 H13,286,0.0294783333333,0.45
+repeated,3,optimized,1,3,80,20,H1 H4 H8,286,0.0328416666667,0.45
+without_sample5,3,equidistant,1,3,79,20,H1 H7 H13,286,0.0439206410256,0.35
+without_sample5,3,pca_leverage,1,3,79,20,H7 H9 H10,286,0.0877174358974,0.15
+without_sample5,3,section_q95,1,3,79,20,H1 H5 H8,286,0.0279166666667,0.5
+without_sample5,3,peak_frequency,1,3,79,20,H1 H5 H8,286,0.0279166666667,0.5
+without_sample5,3,optimized_endpoints,1,3,79,20,H1 H8 H13,286,0.0294783333333,0.45
+without_sample5,3,optimized,1,3,79,20,H1 H4 H8,286,0.0328416666667,0.45
+repeated,3,equidistant,1,4,80,20,H1 H7 H13,286,0.0548733333333,0.3
+repeated,3,pca_leverage,1,4,80,20,H7 H9 H10,286,0.0854808974359,0.1
+repeated,3,section_q95,1,4,80,20,H1 H8 H12,286,0.0311369230769,0.55
+repeated,3,peak_frequency,1,4,80,20,H1 H8 H12,286,0.0311369230769,0.55
+repeated,3,optimized_endpoints,1,4,80,20,H1 H8 H13,286,0.0290835897436,0.65
+repeated,3,optimized,1,4,80,20,H1 H8 H12,286,0.0311369230769,0.55
+without_sample5,3,equidistant,1,4,79,20,H1 H7 H13,286,0.0548733333333,0.3
+without_sample5,3,pca_leverage,1,4,79,20,H7 H9 H10,286,0.0854808974359,0.1
+without_sample5,3,section_q95,1,4,79,20,H1 H8 H12,286,0.0311369230769,0.55
+without_sample5,3,peak_frequency,1,4,79,20,H1 H8 H12,286,0.0311369230769,0.55
+without_sample5,3,optimized_endpoints,1,4,79,20,H1 H8 H13,286,0.0290835897436,0.65
+without_sample5,3,optimized,1,4,79,20,H1 H8 H12,286,0.0311369230769,0.55
+repeated,3,equidistant,1,5,80,20,H1 H7 H13,286,0.0442548717949,0.2
+repeated,3,pca_leverage,1,5,80,20,H7 H8 H9,286,0.0543187179487,0.4
+repeated,3,section_q95,1,5,80,20,H1 H8 H9,286,0.0220783333333,0.55
+repeated,3,peak_frequency,1,5,80,20,H1 H8 H12,286,0.02156,0.55
+repeated,3,optimized_endpoints,1,5,80,20,H1 H8 H13,286,0.015225,0.6
+repeated,3,optimized,1,5,80,20,H1 H8 H12,286,0.02156,0.55
+without_sample5,3,equidistant,1,5,79,20,H1 H7 H13,286,0.0442548717949,0.2
+without_sample5,3,pca_leverage,1,5,79,20,H7 H8 H9,286,0.0543187179487,0.4
+without_sample5,3,section_q95,1,5,79,20,H1 H8 H9,286,0.0220783333333,0.55
+without_sample5,3,peak_frequency,1,5,79,20,H1 H8 H12,286,0.02156,0.55
+without_sample5,3,optimized_endpoints,1,5,79,20,H1 H8 H13,286,0.015225,0.6
+without_sample5,3,optimized,1,5,79,20,H1 H8 H12,286,0.02156,0.55
+repeated,3,equidistant,2,1,80,20,H1 H7 H13,286,0.0572017948718,0.25
+repeated,3,pca_leverage,2,1,80,20,H7 H9 H10,286,0.0887588461538,0.1
+repeated,3,section_q95,2,1,80,20,H1 H5 H8,286,0.0287453846154,0.5
+repeated,3,peak_frequency,2,1,80,20,H1 H5 H8,286,0.0287453846154,0.5
+repeated,3,optimized_endpoints,2,1,80,20,H1 H8 H13,286,0.0233120512821,0.55
+repeated,3,optimized,2,1,80,20,H1 H4 H8,286,0.0298353846154,0.55
+without_sample5,3,equidistant,2,1,79,20,H1 H7 H13,286,0.0572017948718,0.25
+without_sample5,3,pca_leverage,2,1,79,20,H7 H9 H10,286,0.0887588461538,0.1
+without_sample5,3,section_q95,2,1,79,20,H1 H5 H8,286,0.0287453846154,0.5
+without_sample5,3,peak_frequency,2,1,79,20,H1 H5 H8,286,0.0287453846154,0.5
+without_sample5,3,optimized_endpoints,2,1,79,20,H1 H8 H13,286,0.0233120512821,0.55
+without_sample5,3,optimized,2,1,79,20,H1 H4 H8,286,0.0298353846154,0.55
+repeated,3,equidistant,2,2,80,20,H1 H7 H13,286,0.0819588461538,0
+repeated,3,pca_leverage,2,2,80,20,H7 H9 H10,286,0.059065,0.2
+repeated,3,section_q95,2,2,80,20,H1 H8 H12,286,0.0445830769231,0.2
+repeated,3,peak_frequency,2,2,80,20,H1 H8 H12,286,0.0445830769231,0.2
+repeated,3,optimized_endpoints,2,2,80,20,H1 H8 H13,286,0.0544264102564,0.15
+repeated,3,optimized,2,2,80,20,H1 H8 H12,286,0.0445830769231,0.2
+without_sample5,3,equidistant,2,2,79,20,H1 H7 H13,286,0.0819588461538,0
+without_sample5,3,pca_leverage,2,2,79,20,H7 H9 H10,286,0.059065,0.2
+without_sample5,3,section_q95,2,2,79,20,H1 H8 H12,286,0.0445830769231,0.2
+without_sample5,3,peak_frequency,2,2,79,20,H1 H8 H12,286,0.0445830769231,0.2
+without_sample5,3,optimized_endpoints,2,2,79,20,H1 H8 H13,286,0.0544264102564,0.15
+without_sample5,3,optimized,2,2,79,20,H1 H8 H12,286,0.0445830769231,0.2
+repeated,3,equidistant,2,3,80,20,H1 H7 H13,286,0.045233974359,0.4
+repeated,3,pca_leverage,2,3,80,20,H7 H9 H10,286,0.0837483333333,0.15
+repeated,3,section_q95,2,3,80,20,H1 H8 H9,286,0.04092,0.45
+repeated,3,peak_frequency,2,3,80,20,H1 H8 H12,286,0.029885,0.5
+repeated,3,optimized_endpoints,2,3,80,20,H1 H8 H13,286,0.0318333333333,0.5
+repeated,3,optimized,2,3,80,20,H1 H4 H8,286,0.0500633333333,0.4
+without_sample5,3,equidistant,2,3,79,20,H1 H7 H13,286,0.045233974359,0.4
+without_sample5,3,pca_leverage,2,3,79,20,H7 H9 H10,286,0.0837483333333,0.15
+without_sample5,3,section_q95,2,3,79,20,H1 H8 H9,286,0.04092,0.45
+without_sample5,3,peak_frequency,2,3,79,20,H1 H8 H12,286,0.029885,0.5
+without_sample5,3,optimized_endpoints,2,3,79,20,H1 H8 H13,286,0.0318333333333,0.5
+without_sample5,3,optimized,2,3,79,20,H1 H4 H8,286,0.0500633333333,0.4
+repeated,3,equidistant,2,4,80,20,H1 H7 H13,286,0.0608867948718,0.25
+repeated,3,pca_leverage,2,4,80,20,H7 H9 H10,286,0.121326538462,0
+repeated,3,section_q95,2,4,80,20,H1 H8 H9,286,0.02851,0.75
+repeated,3,peak_frequency,2,4,80,20,H1 H5 H8,286,0.023315,0.75
+repeated,3,optimized_endpoints,2,4,80,20,H1 H8 H13,286,0.01764,0.8
+repeated,3,optimized,2,4,80,20,H1 H8 H12,286,0.0263933333333,0.8
+without_sample5,3,equidistant,2,4,80,19,H1 H7 H13,286,0.0640913630229,0.210526315789
+without_sample5,3,pca_leverage,2,4,80,19,H7 H9 H10,286,0.0990279352227,0
+without_sample5,3,section_q95,2,4,80,19,H1 H8 H9,286,0.0300105263158,0.736842105263
+without_sample5,3,peak_frequency,2,4,80,19,H1 H5 H8,286,0.0245421052632,0.736842105263
+without_sample5,3,optimized_endpoints,2,4,80,19,H1 H8 H13,286,0.0185684210526,0.789473684211
+without_sample5,3,optimized,2,4,80,19,H1 H8 H12,286,0.0277824561404,0.789473684211
+repeated,3,equidistant,2,5,80,20,H1 H7 H13,286,0.0390888461538,0.25
+repeated,3,pca_leverage,2,5,80,20,H7 H8 H9,286,0.0475698717949,0.3
+repeated,3,section_q95,2,5,80,20,H1 H5 H8,286,0.0189241025641,0.5
+repeated,3,peak_frequency,2,5,80,20,H1 H8 H12,286,0.0184067948718,0.4
+repeated,3,optimized_endpoints,2,5,80,20,H1 H8 H13,286,0.0232979487179,0.35
+repeated,3,optimized,2,5,80,20,H1 H8 H12,286,0.0184067948718,0.4
+without_sample5,3,equidistant,2,5,79,20,H1 H7 H13,286,0.0390888461538,0.25
+without_sample5,3,pca_leverage,2,5,79,20,H7 H9 H10,286,0.0738482051282,0.15
+without_sample5,3,section_q95,2,5,79,20,H1 H5 H8,286,0.0189241025641,0.5
+without_sample5,3,peak_frequency,2,5,79,20,H1 H8 H12,286,0.0184067948718,0.4
+without_sample5,3,optimized_endpoints,2,5,79,20,H1 H8 H13,286,0.0232979487179,0.35
+without_sample5,3,optimized,2,5,79,20,H1 H8 H12,286,0.0184067948718,0.4
+repeated,3,equidistant,3,1,80,20,H1 H7 H13,286,0.0590808974359,0.2
+repeated,3,pca_leverage,3,1,80,20,H7 H9 H10,286,0.0802493589744,0.15
+repeated,3,section_q95,3,1,80,20,H1 H5 H8,286,0.027595,0.55
+repeated,3,peak_frequency,3,1,80,20,H1 H8 H12,286,0.037855,0.4
+repeated,3,optimized_endpoints,3,1,80,20,H1 H8 H13,286,0.0383216666667,0.45
+repeated,3,optimized,3,1,80,20,H1 H8 H12,286,0.037855,0.4
+without_sample5,3,equidistant,3,1,79,20,H1 H7 H13,286,0.0590808974359,0.2
+without_sample5,3,pca_leverage,3,1,79,20,H7 H9 H10,286,0.0802493589744,0.15
+without_sample5,3,section_q95,3,1,79,20,H1 H5 H8,286,0.027595,0.55
+without_sample5,3,peak_frequency,3,1,79,20,H1 H8 H12,286,0.037855,0.4
+without_sample5,3,optimized_endpoints,3,1,79,20,H1 H8 H13,286,0.0383216666667,0.45
+without_sample5,3,optimized,3,1,79,20,H1 H8 H12,286,0.037855,0.4
+repeated,3,equidistant,3,2,80,20,H1 H7 H13,286,0.0538730769231,0.3
+repeated,3,pca_leverage,3,2,80,20,H9 H10 H11,286,0.0748332051282,0.2
+repeated,3,section_q95,3,2,80,20,H1 H5 H8,286,0.0304566666667,0.55
+repeated,3,peak_frequency,3,2,80,20,H1 H8 H12,286,0.0249555128205,0.55
+repeated,3,optimized_endpoints,3,2,80,20,H1 H8 H13,286,0.0297566666667,0.5
+repeated,3,optimized,3,2,80,20,H1 H8 H12,286,0.0249555128205,0.55
+without_sample5,3,equidistant,3,2,79,20,H1 H7 H13,286,0.0538730769231,0.3
+without_sample5,3,pca_leverage,3,2,79,20,H7 H9 H10,286,0.0685416666667,0.2
+without_sample5,3,section_q95,3,2,79,20,H1 H5 H8,286,0.0304566666667,0.55
+without_sample5,3,peak_frequency,3,2,79,20,H1 H8 H12,286,0.0249555128205,0.55
+without_sample5,3,optimized_endpoints,3,2,79,20,H1 H8 H13,286,0.0297566666667,0.5
+without_sample5,3,optimized,3,2,79,20,H1 H8 H12,286,0.0249555128205,0.55
+repeated,3,equidistant,3,3,80,20,H1 H7 H13,286,0.0721744871795,0.1
+repeated,3,pca_leverage,3,3,80,20,H7 H9 H10,286,0.0808324358974,0.05
+repeated,3,section_q95,3,3,80,20,H1 H8 H12,286,0.0289062820513,0.5
+repeated,3,peak_frequency,3,3,80,20,H1 H5 H8,286,0.0344624358974,0.4
+repeated,3,optimized_endpoints,3,3,80,20,H1 H8 H13,286,0.0432646153846,0.3
+repeated,3,optimized,3,3,80,20,H1 H8 H12,286,0.0289062820513,0.5
+without_sample5,3,equidistant,3,3,79,20,H1 H7 H13,286,0.0721744871795,0.1
+without_sample5,3,pca_leverage,3,3,79,20,H7 H9 H10,286,0.0808324358974,0.05
+without_sample5,3,section_q95,3,3,79,20,H1 H8 H12,286,0.0289062820513,0.5
+without_sample5,3,peak_frequency,3,3,79,20,H1 H5 H8,286,0.0344624358974,0.4
+without_sample5,3,optimized_endpoints,3,3,79,20,H1 H8 H13,286,0.0432646153846,0.3
+without_sample5,3,optimized,3,3,79,20,H1 H8 H12,286,0.0289062820513,0.5
+repeated,3,equidistant,3,4,80,20,H1 H7 H13,286,0.0390443589744,0.35
+repeated,3,pca_leverage,3,4,80,20,H7 H9 H10,286,0.110647307692,0
+repeated,3,section_q95,3,4,80,20,H1 H8 H9,286,0.021155,0.65
+repeated,3,peak_frequency,3,4,80,20,H1 H5 H8,286,0.02318,0.65
+repeated,3,optimized_endpoints,3,4,80,20,H1 H8 H13,286,0.00947,0.75
+repeated,3,optimized,3,4,80,20,H1 H8 H12,286,0.01938,0.7
+without_sample5,3,equidistant,3,4,80,19,H1 H7 H13,286,0.0410993252362,0.315789473684
+without_sample5,3,pca_leverage,3,4,80,19,H7 H9 H10,286,0.0877866396761,0
+without_sample5,3,section_q95,3,4,80,19,H1 H8 H9,286,0.0222684210526,0.631578947368
+without_sample5,3,peak_frequency,3,4,80,19,H1 H5 H8,286,0.0244,0.631578947368
+without_sample5,3,optimized_endpoints,3,4,80,19,H1 H8 H13,286,0.00996842105263,0.736842105263
+without_sample5,3,optimized,3,4,80,19,H1 H8 H12,286,0.0204,0.684210526316
+repeated,3,equidistant,3,5,80,20,H1 H7 H13,286,0.0601974358974,0.2
+repeated,3,pca_leverage,3,5,80,20,H8 H9 H10,286,0.0587364102564,0.35
+repeated,3,section_q95,3,5,80,20,H1 H8 H9,286,0.0278317948718,0.5
+repeated,3,peak_frequency,3,5,80,20,H1 H4 H8,286,0.0337167948718,0.35
+repeated,3,optimized_endpoints,3,5,80,20,H1 H8 H13,286,0.0296967948718,0.35
+repeated,3,optimized,3,5,80,20,H1 H8 H12,286,0.0168467948718,0.5
+without_sample5,3,equidistant,3,5,79,20,H1 H7 H13,286,0.0601974358974,0.2
+without_sample5,3,pca_leverage,3,5,79,20,H8 H9 H10,286,0.0587364102564,0.35
+without_sample5,3,section_q95,3,5,79,20,H1 H8 H9,286,0.0278317948718,0.5
+without_sample5,3,peak_frequency,3,5,79,20,H1 H4 H8,286,0.0337167948718,0.35
+without_sample5,3,optimized_endpoints,3,5,79,20,H1 H8 H13,286,0.0296967948718,0.35
+without_sample5,3,optimized,3,5,79,20,H1 H8 H12,286,0.0168467948718,0.5
+repeated,3,equidistant,4,1,80,20,H1 H7 H13,286,0.0480591025641,0.25
+repeated,3,pca_leverage,4,1,80,20,H7 H8 H9,286,0.0547770512821,0.25
+repeated,3,section_q95,4,1,80,20,H1 H5 H8,286,0.0417357692308,0.3
+repeated,3,peak_frequency,4,1,80,20,H1 H8 H12,286,0.0420393589744,0.2
+repeated,3,optimized_endpoints,4,1,80,20,H1 H8 H13,286,0.0450026923077,0.2
+repeated,3,optimized,4,1,80,20,H1 H8 H12,286,0.0420393589744,0.2
+without_sample5,3,equidistant,4,1,79,20,H1 H7 H13,286,0.0480591025641,0.25
+without_sample5,3,pca_leverage,4,1,79,20,H7 H8 H9,286,0.0547770512821,0.25
+without_sample5,3,section_q95,4,1,79,20,H1 H5 H8,286,0.0417357692308,0.3
+without_sample5,3,peak_frequency,4,1,79,20,H1 H8 H12,286,0.0420393589744,0.2
+without_sample5,3,optimized_endpoints,4,1,79,20,H1 H8 H13,286,0.0450026923077,0.2
+without_sample5,3,optimized,4,1,79,20,H1 H8 H12,286,0.0420393589744,0.2
+repeated,3,equidistant,4,2,80,20,H1 H7 H13,286,0.0561401282051,0.2
+repeated,3,pca_leverage,4,2,80,20,H7 H8 H9,286,0.067418974359,0.45
+repeated,3,section_q95,4,2,80,20,H1 H5 H8,286,0.0294766666667,0.5
+repeated,3,peak_frequency,4,2,80,20,H1 H5 H8,286,0.0294766666667,0.5
+repeated,3,optimized_endpoints,4,2,80,20,H1 H8 H13,286,0.03023,0.55
+repeated,3,optimized,4,2,80,20,H1 H8 H12,286,0.0277338461538,0.55
+without_sample5,3,equidistant,4,2,79,20,H1 H7 H13,286,0.0561401282051,0.2
+without_sample5,3,pca_leverage,4,2,79,20,H7 H8 H9,286,0.067418974359,0.45
+without_sample5,3,section_q95,4,2,79,20,H1 H5 H8,286,0.0294766666667,0.5
+without_sample5,3,peak_frequency,4,2,79,20,H1 H5 H8,286,0.0294766666667,0.5
+without_sample5,3,optimized_endpoints,4,2,79,20,H1 H8 H13,286,0.03023,0.55
+without_sample5,3,optimized,4,2,79,20,H1 H8 H12,286,0.0277338461538,0.55
+repeated,3,equidistant,4,3,80,20,H1 H7 H13,286,0.0555888461538,0.1
+repeated,3,pca_leverage,4,3,80,20,H7 H9 H10,286,0.0815269230769,0.05
+repeated,3,section_q95,4,3,80,20,H1 H8 H9,286,0.0198403846154,0.4
+repeated,3,peak_frequency,4,3,80,20,H1 H8 H12,286,0.0148403846154,0.5
+repeated,3,optimized_endpoints,4,3,80,20,H1 H8 H13,286,0.0200403846154,0.4
+repeated,3,optimized,4,3,80,20,H1 H8 H12,286,0.0148403846154,0.5
+without_sample5,3,equidistant,4,3,79,20,H1 H7 H13,286,0.0555888461538,0.1
+without_sample5,3,pca_leverage,4,3,79,20,H7 H9 H10,286,0.0815269230769,0.05
+without_sample5,3,section_q95,4,3,79,20,H1 H8 H9,286,0.0198403846154,0.4
+without_sample5,3,peak_frequency,4,3,79,20,H1 H8 H12,286,0.0148403846154,0.5
+without_sample5,3,optimized_endpoints,4,3,79,20,H1 H8 H13,286,0.0200403846154,0.4
+without_sample5,3,optimized,4,3,79,20,H1 H8 H12,286,0.0148403846154,0.5
+repeated,3,equidistant,4,4,80,20,H1 H7 H13,286,0.0476423076923,0.45
+repeated,3,pca_leverage,4,4,80,20,H7 H9 H10,286,0.11112,0.1
+repeated,3,section_q95,4,4,80,20,H1 H8 H9,286,0.0378866666667,0.55
+repeated,3,peak_frequency,4,4,80,20,H1 H5 H8,286,0.031195,0.55
+repeated,3,optimized_endpoints,4,4,80,20,H1 H8 H13,286,0.0293,0.6
+repeated,3,optimized,4,4,80,20,H1 H8 H12,286,0.025095,0.65
+without_sample5,3,equidistant,4,4,80,19,H1 H7 H13,286,0.0501497975709,0.421052631579
+without_sample5,3,pca_leverage,4,4,80,19,H7 H9 H10,286,0.0882842105263,0.105263157895
+without_sample5,3,section_q95,4,4,80,19,H1 H8 H9,286,0.0398807017544,0.526315789474
+without_sample5,3,peak_frequency,4,4,80,19,H1 H5 H8,286,0.0328368421053,0.526315789474
+without_sample5,3,optimized_endpoints,4,4,80,19,H1 H8 H13,286,0.0308421052632,0.578947368421
+without_sample5,3,optimized,4,4,80,19,H1 H8 H12,286,0.0264157894737,0.631578947368
+repeated,3,equidistant,4,5,80,20,H1 H7 H13,286,0.0769398717949,0.15
+repeated,3,pca_leverage,4,5,80,20,H7 H9 H10,286,0.0726641025641,0.1
+repeated,3,section_q95,4,5,80,20,H1 H7 H8,286,0.03973,0.55
+repeated,3,peak_frequency,4,5,80,20,H1 H5 H8,286,0.03278,0.6
+repeated,3,optimized_endpoints,4,5,80,20,H1 H8 H13,286,0.0259366666667,0.6
+repeated,3,optimized,4,5,80,20,H1 H3 H8,286,0.0366133333333,0.55
+without_sample5,3,equidistant,4,5,79,20,H1 H7 H13,286,0.0769398717949,0.15
+without_sample5,3,pca_leverage,4,5,79,20,H7 H9 H10,286,0.0726641025641,0.1
+without_sample5,3,section_q95,4,5,79,20,H1 H7 H8,286,0.03973,0.55
+without_sample5,3,peak_frequency,4,5,79,20,H1 H5 H8,286,0.03278,0.6
+without_sample5,3,optimized_endpoints,4,5,79,20,H1 H8 H13,286,0.0259366666667,0.6
+without_sample5,3,optimized,4,5,79,20,H1 H3 H8,286,0.0366133333333,0.55
+repeated,3,equidistant,5,1,80,20,H1 H7 H13,286,0.0350262820513,0.45
+repeated,3,pca_leverage,5,1,80,20,H7 H9 H10,286,0.0799275641026,0.15
+repeated,3,section_q95,5,1,80,20,H1 H8 H9,286,0.0156666666667,0.65
+repeated,3,peak_frequency,5,1,80,20,H1 H5 H8,286,0.0189433333333,0.6
+repeated,3,optimized_endpoints,5,1,80,20,H1 H8 H13,286,0.0162566666667,0.6
+repeated,3,optimized,5,1,80,20,H1 H8 H12,286,0.0168583333333,0.7
+without_sample5,3,equidistant,5,1,79,20,H1 H7 H13,286,0.0350262820513,0.45
+without_sample5,3,pca_leverage,5,1,79,20,H7 H9 H10,286,0.0799275641026,0.15
+without_sample5,3,section_q95,5,1,79,20,H1 H8 H9,286,0.0156666666667,0.65
+without_sample5,3,peak_frequency,5,1,79,20,H1 H5 H8,286,0.0189433333333,0.6
+without_sample5,3,optimized_endpoints,5,1,79,20,H1 H8 H13,286,0.0162566666667,0.6
+without_sample5,3,optimized,5,1,79,20,H1 H8 H12,286,0.0168583333333,0.7
+repeated,3,equidistant,5,2,80,20,H1 H7 H13,286,0.0737297435897,0.2
+repeated,3,pca_leverage,5,2,80,20,H7 H9 H10,286,0.0789230769231,0.15
+repeated,3,section_q95,5,2,80,20,H1 H8 H11,286,0.041595,0.45
+repeated,3,peak_frequency,5,2,80,20,H1 H5 H8,286,0.0467107692308,0.4
+repeated,3,optimized_endpoints,5,2,80,20,H1 H8 H13,286,0.0413557692308,0.45
+repeated,3,optimized,5,2,80,20,H1 H8 H12,286,0.0324457692308,0.5
+without_sample5,3,equidistant,5,2,79,20,H1 H7 H13,286,0.0737297435897,0.2
+without_sample5,3,pca_leverage,5,2,79,20,H7 H9 H10,286,0.0789230769231,0.15
+without_sample5,3,section_q95,5,2,79,20,H1 H8 H11,286,0.041595,0.45
+without_sample5,3,peak_frequency,5,2,79,20,H1 H5 H8,286,0.0467107692308,0.4
+without_sample5,3,optimized_endpoints,5,2,79,20,H1 H8 H13,286,0.0413557692308,0.45
+without_sample5,3,optimized,5,2,79,20,H1 H8 H12,286,0.0324457692308,0.5
+repeated,3,equidistant,5,3,80,20,H1 H7 H13,286,0.0516930769231,0.15
+repeated,3,pca_leverage,5,3,80,20,H7 H8 H9,286,0.07763,0.3
+repeated,3,section_q95,5,3,80,20,H1 H5 H8,286,0.0330483333333,0.45
+repeated,3,peak_frequency,5,3,80,20,H1 H8 H12,286,0.0253164102564,0.4
+repeated,3,optimized_endpoints,5,3,80,20,H1 H8 H13,286,0.0330964102564,0.35
+repeated,3,optimized,5,3,80,20,H1 H8 H12,286,0.0253164102564,0.4
+without_sample5,3,equidistant,5,3,80,19,H1 H7 H13,286,0.0544137651822,0.105263157895
+without_sample5,3,pca_leverage,5,3,80,19,H7 H8 H9,286,0.0561894736842,0.315789473684
+without_sample5,3,section_q95,5,3,80,19,H1 H5 H8,286,0.0347877192982,0.421052631579
+without_sample5,3,peak_frequency,5,3,80,19,H1 H8 H12,286,0.0266488529015,0.368421052632
+without_sample5,3,optimized_endpoints,5,3,80,19,H1 H8 H13,286,0.0348383265857,0.315789473684
+without_sample5,3,optimized,5,3,80,19,H1 H8 H12,286,0.0266488529015,0.368421052632
+repeated,3,equidistant,5,4,80,20,H1 H7 H13,286,0.0581869230769,0.2
+repeated,3,pca_leverage,5,4,80,20,H7 H9 H10,286,0.0895507692308,0.05
+repeated,3,section_q95,5,4,80,20,H1 H8 H9,286,0.0390942307692,0.5
+repeated,3,peak_frequency,5,4,80,20,H1 H8 H12,286,0.0302842307692,0.5
+repeated,3,optimized_endpoints,5,4,80,20,H1 H8 H13,286,0.0303003846154,0.55
+repeated,3,optimized,5,4,80,20,H1 H8 H12,286,0.0302842307692,0.5
+without_sample5,3,equidistant,5,4,79,20,H1 H7 H13,286,0.0581869230769,0.2
+without_sample5,3,pca_leverage,5,4,79,20,H7 H9 H10,286,0.0895507692308,0.05
+without_sample5,3,section_q95,5,4,79,20,H1 H8 H9,286,0.0390942307692,0.5
+without_sample5,3,peak_frequency,5,4,79,20,H1 H8 H12,286,0.0302842307692,0.5
+without_sample5,3,optimized_endpoints,5,4,79,20,H1 H8 H13,286,0.0303003846154,0.55
+without_sample5,3,optimized,5,4,79,20,H1 H8 H12,286,0.0302842307692,0.5
+repeated,3,equidistant,5,5,80,20,H1 H7 H13,286,0.0657342307692,0.15
+repeated,3,pca_leverage,5,5,80,20,H7 H9 H10,286,0.0750603846154,0.15
+repeated,3,section_q95,5,5,80,20,H1 H5 H8,286,0.020655,0.55
+repeated,3,peak_frequency,5,5,80,20,H1 H4 H8,286,0.0306888461538,0.4
+repeated,3,optimized_endpoints,5,5,80,20,H1 H8 H13,286,0.0295005128205,0.4
+repeated,3,optimized,5,5,80,20,H1 H8 H12,286,0.0230388461538,0.55
+without_sample5,3,equidistant,5,5,79,20,H1 H7 H13,286,0.0657342307692,0.15
+without_sample5,3,pca_leverage,5,5,79,20,H6 H7 H9,286,0.0924520512821,0.1
+without_sample5,3,section_q95,5,5,79,20,H1 H5 H8,286,0.020655,0.55
+without_sample5,3,peak_frequency,5,5,79,20,H1 H4 H8,286,0.0306888461538,0.4
+without_sample5,3,optimized_endpoints,5,5,79,20,H1 H8 H13,286,0.0295005128205,0.4
+without_sample5,3,optimized,5,5,79,20,H1 H8 H12,286,0.0230388461538,0.55
+id_blocks,3,equidistant,1,1,80,20,H1 H7 H13,286,0.0451482051282,0.2
+id_blocks,3,pca_leverage,1,1,80,20,H7 H9 H10,286,0.0989451282051,0.05
+id_blocks,3,section_q95,1,1,80,20,H1 H8 H9,286,0.0207674358974,0.55
+id_blocks,3,peak_frequency,1,1,80,20,H1 H8 H12,286,0.0124424358974,0.65
+id_blocks,3,optimized_endpoints,1,1,80,20,H1 H8 H13,286,0.0126385897436,0.6
+id_blocks,3,optimized,1,1,80,20,H1 H8 H12,286,0.0124424358974,0.65
+id_blocks,3,equidistant,1,2,80,20,H1 H7 H13,286,0.0498997435897,0.25
+id_blocks,3,pca_leverage,1,2,80,20,H7 H9 H10,286,0.0961805128205,0.05
+id_blocks,3,section_q95,1,2,80,20,H1 H8 H9,286,0.02441,0.6
+id_blocks,3,peak_frequency,1,2,80,20,H1 H8 H12,286,0.01403,0.65
+id_blocks,3,optimized_endpoints,1,2,80,20,H1 H8 H13,286,0.0278933333333,0.55
+id_blocks,3,optimized,1,2,80,20,H1 H8 H12,286,0.01403,0.65
+id_blocks,3,equidistant,1,3,80,20,H1 H7 H13,286,0.0478203846154,0.5
+id_blocks,3,pca_leverage,1,3,80,20,H7 H9 H10,286,0.0916238461538,0.1
+id_blocks,3,section_q95,1,3,80,20,H1 H8 H10,286,0.0537903846154,0.5
+id_blocks,3,peak_frequency,1,3,80,20,H1 H5 H8,286,0.0451353846154,0.5
+id_blocks,3,optimized_endpoints,1,3,80,20,H1 H8 H13,286,0.0375453846154,0.55
+id_blocks,3,optimized,1,3,80,20,H1 H8 H12,286,0.0324220512821,0.55
+id_blocks,3,equidistant,1,4,80,20,H1 H7 H13,286,0.0653392307692,0.05
+id_blocks,3,pca_leverage,1,4,80,20,H7 H9 H10,286,0.0726087179487,0.1
+id_blocks,3,section_q95,1,4,80,20,H1 H4 H8,286,0.0374207692308,0.3
+id_blocks,3,peak_frequency,1,4,80,20,H1 H8 H12,286,0.0280657692308,0.35
+id_blocks,3,optimized_endpoints,1,4,80,20,H1 H8 H13,286,0.0331074358974,0.25
+id_blocks,3,optimized,1,4,80,20,H1 H8 H12,286,0.0280657692308,0.35
+id_blocks,3,equidistant,1,5,80,20,H1 H7 H13,286,0.0761626923077,0.15
+id_blocks,3,pca_leverage,1,5,80,20,H8 H9 H10,286,0.0482620512821,0.55
+id_blocks,3,section_q95,1,5,80,20,H1 H8 H12,286,0.0409833333333,0.45
+id_blocks,3,peak_frequency,1,5,80,20,H1 H8 H12,286,0.0409833333333,0.45
+id_blocks,3,optimized_endpoints,1,5,80,20,H1 H8 H13,286,0.039325,0.4
+id_blocks,3,optimized,1,5,80,20,H1 H8 H12,286,0.0409833333333,0.45
+repeated,5,equidistant,1,1,80,20,H1 H4 H7 H10 H13,1287,0.0444574358974,0.35
+repeated,5,pca_leverage,1,1,80,20,H6 H7 H8 H9 H10,1287,0.0531073076923,0.35
+repeated,5,section_q95,1,1,80,20,H1 H5 H8 H12 H13,1287,0.0223574358974,0.45
+repeated,5,peak_frequency,1,1,80,20,H1 H4 H5 H8 H12,1287,0.0235174358974,0.5
+repeated,5,optimized_endpoints,1,1,80,20,H1 H4 H8 H12 H13,1287,0.0291224358974,0.35
+repeated,5,optimized,1,1,80,20,H1 H4 H8 H12 H13,1287,0.0291224358974,0.35
+without_sample5,5,equidistant,1,1,79,20,H1 H4 H7 H10 H13,1287,0.0444574358974,0.35
+without_sample5,5,pca_leverage,1,1,79,20,H6 H7 H8 H9 H10,1287,0.0531073076923,0.35
+without_sample5,5,section_q95,1,1,79,20,H1 H5 H8 H12 H13,1287,0.0223574358974,0.45
+without_sample5,5,peak_frequency,1,1,79,20,H1 H4 H5 H8 H12,1287,0.0235174358974,0.5
+without_sample5,5,optimized_endpoints,1,1,79,20,H1 H4 H8 H12 H13,1287,0.0291224358974,0.35
+without_sample5,5,optimized,1,1,79,20,H1 H4 H8 H12 H13,1287,0.0291224358974,0.35
+repeated,5,equidistant,1,2,80,20,H1 H4 H7 H10 H13,1287,0.0417920512821,0.3
+repeated,5,pca_leverage,1,2,80,20,H6 H7 H9 H10 H11,1287,0.0763852564103,0.2
+repeated,5,section_q95,1,2,80,20,H1 H5 H8 H11 H12,1287,0.0115333333333,0.75
+repeated,5,peak_frequency,1,2,80,20,H1 H3 H4 H5 H8,1287,0.0203687179487,0.55
+repeated,5,optimized_endpoints,1,2,80,20,H1 H5 H8 H12 H13,1287,0.0137487179487,0.7
+repeated,5,optimized,1,2,80,20,H1 H4 H5 H8 H12,1287,0.00822371794872,0.8
+without_sample5,5,equidistant,1,2,80,19,H1 H4 H7 H10 H13,1287,0.0439916329285,0.263157894737
+without_sample5,5,pca_leverage,1,2,80,19,H6 H7 H9 H10 H11,1287,0.0574095816464,0.210526315789
+without_sample5,5,section_q95,1,2,80,19,H1 H5 H8 H11 H12,1287,0.0121403508772,0.736842105263
+without_sample5,5,peak_frequency,1,2,80,19,H1 H3 H4 H5 H8,1287,0.0214407557355,0.526315789474
+without_sample5,5,optimized_endpoints,1,2,80,19,H1 H5 H8 H12 H13,1287,0.0144723346829,0.684210526316
+without_sample5,5,optimized,1,2,80,19,H1 H4 H5 H8 H12,1287,0.00865654520918,0.789473684211
+repeated,5,equidistant,1,3,80,20,H1 H4 H7 H10 H13,1287,0.0375533333333,0.35
+repeated,5,pca_leverage,1,3,80,20,H7 H8 H9 H10 H11,1287,0.0604807692308,0.3
+repeated,5,section_q95,1,3,80,20,H1 H4 H5 H7 H8,1287,0.0245,0.55
+repeated,5,peak_frequency,1,3,80,20,H1 H4 H5 H8 H12,1287,0.00804166666667,0.7
+repeated,5,optimized_endpoints,1,3,80,20,H1 H4 H8 H12 H13,1287,0.0110283333333,0.65
+repeated,5,optimized,1,3,80,20,H1 H4 H5 H8 H12,1287,0.00804166666667,0.7
+without_sample5,5,equidistant,1,3,79,20,H1 H4 H7 H10 H13,1287,0.0375533333333,0.35
+without_sample5,5,pca_leverage,1,3,79,20,H6 H7 H9 H10 H11,1287,0.0800507692308,0.25
+without_sample5,5,section_q95,1,3,79,20,H1 H4 H5 H7 H8,1287,0.0245,0.55
+without_sample5,5,peak_frequency,1,3,79,20,H1 H4 H5 H8 H12,1287,0.00804166666667,0.7
+without_sample5,5,optimized_endpoints,1,3,79,20,H1 H4 H8 H12 H13,1287,0.0110283333333,0.65
+without_sample5,5,optimized,1,3,79,20,H1 H4 H5 H8 H12,1287,0.00804166666667,0.7
+repeated,5,equidistant,1,4,80,20,H1 H4 H7 H10 H13,1287,0.0279621794872,0.45
+repeated,5,pca_leverage,1,4,80,20,H7 H8 H9 H10 H11,1287,0.0490470512821,0.5
+repeated,5,section_q95,1,4,80,20,H1 H5 H8 H11 H12,1287,0.0237716666667,0.65
+repeated,5,peak_frequency,1,4,80,20,H1 H3 H5 H8 H12,1287,0.0143766666667,0.65
+repeated,5,optimized_endpoints,1,4,80,20,H1 H5 H8 H12 H13,1287,0.0203466666667,0.7
+repeated,5,optimized,1,4,80,20,H1 H5 H8 H12 H13,1287,0.0203466666667,0.7
+without_sample5,5,equidistant,1,4,79,20,H1 H4 H7 H10 H13,1287,0.0279621794872,0.45
+without_sample5,5,pca_leverage,1,4,79,20,H7 H8 H9 H10 H11,1287,0.0490470512821,0.5
+without_sample5,5,section_q95,1,4,79,20,H1 H5 H8 H11 H12,1287,0.0237716666667,0.65
+without_sample5,5,peak_frequency,1,4,79,20,H1 H3 H5 H8 H12,1287,0.0143766666667,0.65
+without_sample5,5,optimized_endpoints,1,4,79,20,H1 H5 H8 H12 H13,1287,0.0203466666667,0.7
+without_sample5,5,optimized,1,4,79,20,H1 H5 H8 H12 H13,1287,0.0203466666667,0.7
+repeated,5,equidistant,1,5,80,20,H1 H4 H7 H10 H13,1287,0.0292723076923,0.25
+repeated,5,pca_leverage,1,5,80,20,H7 H8 H9 H10 H11,1287,0.0330253846154,0.45
+repeated,5,section_q95,1,5,80,20,H1 H5 H8 H9 H12,1287,0.0143783333333,0.7
+repeated,5,peak_frequency,1,5,80,20,H1 H4 H5 H8 H12,1287,0.016185,0.75
+repeated,5,optimized_endpoints,1,5,80,20,H1 H4 H8 H12 H13,1287,0.01404,0.65
+repeated,5,optimized,1,5,80,20,H1 H4 H5 H8 H12,1287,0.016185,0.75
+without_sample5,5,equidistant,1,5,79,20,H1 H4 H7 H10 H13,1287,0.0292723076923,0.25
+without_sample5,5,pca_leverage,1,5,79,20,H6 H7 H8 H9 H10,1287,0.0413387179487,0.4
+without_sample5,5,section_q95,1,5,79,20,H1 H5 H8 H9 H12,1287,0.0143783333333,0.7
+without_sample5,5,peak_frequency,1,5,79,20,H1 H4 H5 H8 H12,1287,0.016185,0.75
+without_sample5,5,optimized_endpoints,1,5,79,20,H1 H4 H8 H12 H13,1287,0.01404,0.65
+without_sample5,5,optimized,1,5,79,20,H1 H4 H5 H8 H12,1287,0.016185,0.75
+repeated,5,equidistant,2,1,80,20,H1 H4 H7 H10 H13,1287,0.0486437179487,0.3
+repeated,5,pca_leverage,2,1,80,20,H6 H7 H8 H9 H10,1287,0.0477838461538,0.4
+repeated,5,section_q95,2,1,80,20,H1 H4 H5 H8 H10,1287,0.0276603846154,0.55
+repeated,5,peak_frequency,2,1,80,20,H1 H3 H4 H5 H8,1287,0.0268853846154,0.55
+repeated,5,optimized_endpoints,2,1,80,20,H1 H4 H8 H12 H13,1287,0.00490705128205,0.85
+repeated,5,optimized,2,1,80,20,H1 H4 H5 H8 H12,1287,0.00759038461538,0.8
+without_sample5,5,equidistant,2,1,79,20,H1 H4 H7 H10 H13,1287,0.0486437179487,0.3
+without_sample5,5,pca_leverage,2,1,79,20,H6 H7 H8 H9 H10,1287,0.0477838461538,0.4
+without_sample5,5,section_q95,2,1,79,20,H1 H4 H5 H8 H10,1287,0.0276603846154,0.55
+without_sample5,5,peak_frequency,2,1,79,20,H1 H3 H4 H5 H8,1287,0.0268853846154,0.55
+without_sample5,5,optimized_endpoints,2,1,79,20,H1 H4 H8 H12 H13,1287,0.00490705128205,0.85
+without_sample5,5,optimized,2,1,79,20,H1 H4 H5 H8 H12,1287,0.00759038461538,0.8
+repeated,5,equidistant,2,2,80,20,H1 H4 H7 H10 H13,1287,0.027835,0.35
+repeated,5,pca_leverage,2,2,80,20,H6 H7 H8 H9 H10,1287,0.035635,0.4
+repeated,5,section_q95,2,2,80,20,H1 H8 H11 H12 H13,1287,0.040285,0.25
+repeated,5,peak_frequency,2,2,80,20,H1 H3 H5 H8 H12,1287,0.02204,0.45
+repeated,5,optimized_endpoints,2,2,80,20,H1 H5 H8 H12 H13,1287,0.032385,0.4
+repeated,5,optimized,2,2,80,20,H1 H5 H8 H12 H13,1287,0.032385,0.4
+without_sample5,5,equidistant,2,2,79,20,H1 H4 H7 H10 H13,1287,0.027835,0.35
+without_sample5,5,pca_leverage,2,2,79,20,H6 H7 H8 H9 H10,1287,0.035635,0.4
+without_sample5,5,section_q95,2,2,79,20,H1 H8 H11 H12 H13,1287,0.040285,0.25
+without_sample5,5,peak_frequency,2,2,79,20,H1 H3 H5 H8 H12,1287,0.02204,0.45
+without_sample5,5,optimized_endpoints,2,2,79,20,H1 H5 H8 H12 H13,1287,0.032385,0.4
+without_sample5,5,optimized,2,2,79,20,H1 H5 H8 H12 H13,1287,0.032385,0.4
+repeated,5,equidistant,2,3,80,20,H1 H4 H7 H10 H13,1287,0.0316333333333,0.45
+repeated,5,pca_leverage,2,3,80,20,H7 H8 H9 H10 H11,1287,0.0529811538462,0.35
+repeated,5,section_q95,2,3,80,20,H1 H4 H5 H8 H9,1287,0.031945,0.55
+repeated,5,peak_frequency,2,3,80,20,H1 H4 H5 H8 H12,1287,0.02091,0.6
+repeated,5,optimized_endpoints,2,3,80,20,H1 H4 H8 H12 H13,1287,0.01995,0.6
+repeated,5,optimized,2,3,80,20,H1 H4 H5 H8 H12,1287,0.02091,0.6
+without_sample5,5,equidistant,2,3,79,20,H1 H4 H7 H10 H13,1287,0.0316333333333,0.45
+without_sample5,5,pca_leverage,2,3,79,20,H7 H8 H9 H10 H11,1287,0.0529811538462,0.35
+without_sample5,5,section_q95,2,3,79,20,H1 H4 H5 H8 H9,1287,0.031945,0.55
+without_sample5,5,peak_frequency,2,3,79,20,H1 H4 H5 H8 H12,1287,0.02091,0.6
+without_sample5,5,optimized_endpoints,2,3,79,20,H1 H4 H8 H12 H13,1287,0.01995,0.6
+without_sample5,5,optimized,2,3,79,20,H1 H4 H5 H8 H12,1287,0.02091,0.6
+repeated,5,equidistant,2,4,80,20,H1 H4 H7 H10 H13,1287,0.0414464102564,0.35
+repeated,5,pca_leverage,2,4,80,20,H6 H7 H8 H9 H10,1287,0.0726984615385,0.55
+repeated,5,section_q95,2,4,80,20,H1 H5 H8 H9 H12,1287,0.021565,0.8
+repeated,5,peak_frequency,2,4,80,20,H1 H5 H8 H9 H12,1287,0.021565,0.8
+repeated,5,optimized_endpoints,2,4,80,20,H1 H5 H8 H12 H13,1287,0.01167,0.85
+repeated,5,optimized,2,4,80,20,H1 H4 H5 H8 H12,1287,0.011295,0.9
+without_sample5,5,equidistant,2,4,80,19,H1 H4 H7 H10 H13,1287,0.0436278002699,0.315789473684
+without_sample5,5,pca_leverage,2,4,80,19,H6 H7 H8 H9 H10,1287,0.0509983805668,0.578947368421
+without_sample5,5,section_q95,2,4,80,19,H1 H5 H8 H9 H12,1287,0.0227,0.789473684211
+without_sample5,5,peak_frequency,2,4,80,19,H1 H5 H8 H9 H12,1287,0.0227,0.789473684211
+without_sample5,5,optimized_endpoints,2,4,80,19,H1 H5 H8 H12 H13,1287,0.0122842105263,0.842105263158
+without_sample5,5,optimized,2,4,80,19,H1 H4 H5 H8 H12,1287,0.0118894736842,0.894736842105
+repeated,5,equidistant,2,5,80,20,H1 H4 H7 H10 H13,1287,0.0314788461538,0.25
+repeated,5,pca_leverage,2,5,80,20,H7 H8 H9 H10 H11,1287,0.0426461538462,0.35
+repeated,5,section_q95,2,5,80,20,H1 H5 H8 H11 H12,1287,0.0100337179487,0.6
+repeated,5,peak_frequency,2,5,80,20,H1 H4 H5 H8 H12,1287,0.0122491025641,0.55
+repeated,5,optimized_endpoints,2,5,80,20,H1 H4 H8 H12 H13,1287,0.0161979487179,0.4
+repeated,5,optimized,2,5,80,20,H1 H4 H8 H12 H13,1287,0.0161979487179,0.4
+without_sample5,5,equidistant,2,5,79,20,H1 H4 H7 H10 H13,1287,0.0314788461538,0.25
+without_sample5,5,pca_leverage,2,5,79,20,H6 H7 H8 H9 H10,1287,0.0426198717949,0.35
+without_sample5,5,section_q95,2,5,79,20,H1 H5 H8 H9 H12,1287,0.0100224358974,0.65
+without_sample5,5,peak_frequency,2,5,79,20,H1 H4 H5 H8 H12,1287,0.0122491025641,0.55
+without_sample5,5,optimized_endpoints,2,5,79,20,H1 H4 H8 H12 H13,1287,0.0161979487179,0.4
+without_sample5,5,optimized,2,5,79,20,H1 H4 H8 H12 H13,1287,0.0161979487179,0.4
+repeated,5,equidistant,3,1,80,20,H1 H4 H7 H10 H13,1287,0.0377766666667,0.25
+repeated,5,pca_leverage,3,1,80,20,H7 H8 H9 H10 H11,1287,0.0493276923077,0.45
+repeated,5,section_q95,3,1,80,20,H1 H5 H7 H8 H12,1287,0.017295,0.6
+repeated,5,peak_frequency,3,1,80,20,H1 H4 H5 H8 H12,1287,0.0157516666667,0.6
+repeated,5,optimized_endpoints,3,1,80,20,H1 H4 H8 H12 H13,1287,0.0241083333333,0.5
+repeated,5,optimized,3,1,80,20,H1 H4 H8 H12 H13,1287,0.0241083333333,0.5
+without_sample5,5,equidistant,3,1,79,20,H1 H4 H7 H10 H13,1287,0.0377766666667,0.25
+without_sample5,5,pca_leverage,3,1,79,20,H6 H7 H8 H9 H10,1287,0.0449776923077,0.55
+without_sample5,5,section_q95,3,1,79,20,H1 H5 H7 H8 H12,1287,0.017295,0.6
+without_sample5,5,peak_frequency,3,1,79,20,H1 H4 H5 H8 H12,1287,0.0157516666667,0.6
+without_sample5,5,optimized_endpoints,3,1,79,20,H1 H4 H8 H12 H13,1287,0.0241083333333,0.5
+without_sample5,5,optimized,3,1,79,20,H1 H4 H8 H12 H13,1287,0.0241083333333,0.5
+repeated,5,equidistant,3,2,80,20,H1 H4 H7 H10 H13,1287,0.0223116666667,0.5
+repeated,5,pca_leverage,3,2,80,20,H7 H8 H9 H10 H11,1287,0.0454344871795,0.4
+repeated,5,section_q95,3,2,80,20,H1 H4 H5 H7 H8,1287,0.0227216666667,0.6
+repeated,5,peak_frequency,3,2,80,20,H1 H4 H5 H8 H12,1287,0.0153966666667,0.7
+repeated,5,optimized_endpoints,3,2,80,20,H1 H4 H8 H12 H13,1287,0.0128216666667,0.65
+repeated,5,optimized,3,2,80,20,H1 H4 H5 H8 H12,1287,0.0153966666667,0.7
+without_sample5,5,equidistant,3,2,79,20,H1 H4 H7 H10 H13,1287,0.0223116666667,0.5
+without_sample5,5,pca_leverage,3,2,79,20,H6 H7 H9 H10 H11,1287,0.0603666666667,0.2
+without_sample5,5,section_q95,3,2,79,20,H1 H4 H5 H7 H8,1287,0.0227216666667,0.6
+without_sample5,5,peak_frequency,3,2,79,20,H1 H4 H5 H8 H12,1287,0.0153966666667,0.7
+without_sample5,5,optimized_endpoints,3,2,79,20,H1 H4 H8 H12 H13,1287,0.0128216666667,0.65
+without_sample5,5,optimized,3,2,79,20,H1 H4 H5 H8 H12,1287,0.0153966666667,0.7
+repeated,5,equidistant,3,3,80,20,H1 H4 H7 H10 H13,1287,0.0417429487179,0.25
+repeated,5,pca_leverage,3,3,80,20,H6 H7 H8 H9 H10,1287,0.0506441025641,0.3
+repeated,5,section_q95,3,3,80,20,H1 H7 H8 H11 H12,1287,0.0212388461538,0.65
+repeated,5,peak_frequency,3,3,80,20,H1 H5 H8 H9 H12,1287,0.0232824358974,0.6
+repeated,5,optimized_endpoints,3,3,80,20,H1 H5 H8 H12 H13,1287,0.0238174358974,0.6
+repeated,5,optimized,3,3,80,20,H1 H5 H8 H12 H13,1287,0.0238174358974,0.6
+without_sample5,5,equidistant,3,3,79,20,H1 H4 H7 H10 H13,1287,0.0417429487179,0.25
+without_sample5,5,pca_leverage,3,3,79,20,H6 H7 H8 H9 H10,1287,0.0506441025641,0.3
+without_sample5,5,section_q95,3,3,79,20,H1 H7 H8 H11 H12,1287,0.0212388461538,0.65
+without_sample5,5,peak_frequency,3,3,79,20,H1 H5 H8 H9 H12,1287,0.0232824358974,0.6
+without_sample5,5,optimized_endpoints,3,3,79,20,H1 H5 H8 H12 H13,1287,0.0238174358974,0.6
+without_sample5,5,optimized,3,3,79,20,H1 H5 H8 H12 H13,1287,0.0238174358974,0.6
+repeated,5,equidistant,3,4,80,20,H1 H4 H7 H10 H13,1287,0.0288166666667,0.45
+repeated,5,pca_leverage,3,4,80,20,H6 H7 H8 H9 H10,1287,0.062813974359,0.45
+repeated,5,section_q95,3,4,80,20,H1 H5 H8 H9 H12,1287,0.0155133333333,0.7
+repeated,5,peak_frequency,3,4,80,20,H1 H3 H5 H8 H12,1287,0.014955,0.7
+repeated,5,optimized_endpoints,3,4,80,20,H1 H4 H8 H12 H13,1287,0.004225,0.9
+repeated,5,optimized,3,4,80,20,H1 H4 H5 H8 H12,1287,0.01211,0.8
+without_sample5,5,equidistant,3,4,80,19,H1 H4 H7 H10 H13,1287,0.0303333333333,0.421052631579
+without_sample5,5,pca_leverage,3,4,80,19,H6 H7 H8 H9 H10,1287,0.04059365722,0.473684210526
+without_sample5,5,section_q95,3,4,80,19,H1 H5 H8 H9 H12,1287,0.0163298245614,0.684210526316
+without_sample5,5,peak_frequency,3,4,80,19,H1 H3 H5 H8 H12,1287,0.0157421052632,0.684210526316
+without_sample5,5,optimized_endpoints,3,4,80,19,H1 H4 H8 H12 H13,1287,0.00444736842105,0.894736842105
+without_sample5,5,optimized,3,4,80,19,H1 H4 H5 H8 H12,1287,0.0127473684211,0.789473684211
+repeated,5,equidistant,3,5,80,20,H1 H4 H7 H10 H13,1287,0.0503893589744,0.25
+repeated,5,pca_leverage,3,5,80,20,H7 H8 H9 H10 H11,1287,0.0484480769231,0.45
+repeated,5,section_q95,3,5,80,20,H1 H4 H8 H9 H10,1287,0.0258287179487,0.55
+repeated,5,peak_frequency,3,5,80,20,H1 H4 H5 H8 H12,1287,0.0136737179487,0.6
+repeated,5,optimized_endpoints,3,5,80,20,H1 H4 H8 H12 H13,1287,0.0168467948718,0.5
+repeated,5,optimized,3,5,80,20,H1 H4 H5 H8 H12,1287,0.0136737179487,0.6
+without_sample5,5,equidistant,3,5,79,20,H1 H4 H7 H10 H13,1287,0.0503893589744,0.25
+without_sample5,5,pca_leverage,3,5,79,20,H7 H8 H9 H10 H11,1287,0.0484480769231,0.45
+without_sample5,5,section_q95,3,5,79,20,H1 H4 H8 H9 H10,1287,0.0258287179487,0.55
+without_sample5,5,peak_frequency,3,5,79,20,H1 H4 H5 H8 H12,1287,0.0136737179487,0.6
+without_sample5,5,optimized_endpoints,3,5,79,20,H1 H4 H8 H12 H13,1287,0.0168467948718,0.5
+without_sample5,5,optimized,3,5,79,20,H1 H4 H5 H8 H12,1287,0.0136737179487,0.6
+repeated,5,equidistant,4,1,80,20,H1 H4 H7 H10 H13,1287,0.026946025641,0.4
+repeated,5,pca_leverage,4,1,80,20,H6 H7 H8 H9 H10,1287,0.0434405128205,0.35
+repeated,5,section_q95,4,1,80,20,H1 H5 H8 H11 H12,1287,0.0338620512821,0.4
+repeated,5,peak_frequency,4,1,80,20,H1 H4 H5 H8 H12,1287,0.0219524358974,0.4
+repeated,5,optimized_endpoints,4,1,80,20,H1 H5 H8 H12 H13,1287,0.0332274358974,0.3
+repeated,5,optimized,4,1,80,20,H1 H5 H8 H12 H13,1287,0.0332274358974,0.3
+without_sample5,5,equidistant,4,1,79,20,H1 H4 H7 H10 H13,1287,0.026946025641,0.4
+without_sample5,5,pca_leverage,4,1,79,20,H6 H7 H8 H9 H10,1287,0.0434405128205,0.35
+without_sample5,5,section_q95,4,1,79,20,H1 H5 H8 H11 H12,1287,0.0338620512821,0.4
+without_sample5,5,peak_frequency,4,1,79,20,H1 H4 H5 H8 H12,1287,0.0219524358974,0.4
+without_sample5,5,optimized_endpoints,4,1,79,20,H1 H5 H8 H12 H13,1287,0.0332274358974,0.3
+without_sample5,5,optimized,4,1,79,20,H1 H5 H8 H12 H13,1287,0.0332274358974,0.3
+repeated,5,equidistant,4,2,80,20,H1 H4 H7 H10 H13,1287,0.0255316666667,0.35
+repeated,5,pca_leverage,4,2,80,20,H6 H7 H8 H9 H10,1287,0.060888974359,0.5
+repeated,5,section_q95,4,2,80,20,H1 H5 H7 H8 H12,1287,0.0197766666667,0.55
+repeated,5,peak_frequency,4,2,80,20,H1 H3 H5 H8 H12,1287,0.0181016666667,0.6
+repeated,5,optimized_endpoints,4,2,80,20,H1 H5 H8 H12 H13,1287,0.0171016666667,0.6
+repeated,5,optimized,4,2,80,20,H1 H3 H5 H8 H12,1287,0.0181016666667,0.6
+without_sample5,5,equidistant,4,2,79,20,H1 H4 H7 H10 H13,1287,0.0255316666667,0.35
+without_sample5,5,pca_leverage,4,2,79,20,H6 H7 H8 H9 H10,1287,0.060888974359,0.5
+without_sample5,5,section_q95,4,2,79,20,H1 H5 H8 H9 H12,1287,0.01755,0.65
+without_sample5,5,peak_frequency,4,2,79,20,H1 H3 H5 H8 H12,1287,0.0181016666667,0.6
+without_sample5,5,optimized_endpoints,4,2,79,20,H1 H5 H8 H12 H13,1287,0.0171016666667,0.6
+without_sample5,5,optimized,4,2,79,20,H1 H3 H5 H8 H12,1287,0.0181016666667,0.6
+repeated,5,equidistant,4,3,80,20,H1 H4 H7 H10 H13,1287,0.0367896153846,0.2
+repeated,5,pca_leverage,4,3,80,20,H7 H8 H9 H10 H11,1287,0.034516025641,0.4
+repeated,5,section_q95,4,3,80,20,H1 H4 H8 H9 H12,1287,0.0134553846154,0.55
+repeated,5,peak_frequency,4,3,80,20,H1 H4 H8 H9 H12,1287,0.0134553846154,0.55
+repeated,5,optimized_endpoints,4,3,80,20,H1 H4 H8 H12 H13,1287,0.0136553846154,0.55
+repeated,5,optimized,4,3,80,20,H1 H4 H8 H12 H13,1287,0.0136553846154,0.55
+without_sample5,5,equidistant,4,3,79,20,H1 H4 H7 H10 H13,1287,0.0367896153846,0.2
+without_sample5,5,pca_leverage,4,3,79,20,H7 H8 H9 H10 H11,1287,0.034516025641,0.4
+without_sample5,5,section_q95,4,3,79,20,H1 H4 H8 H9 H12,1287,0.0134553846154,0.55
+without_sample5,5,peak_frequency,4,3,79,20,H1 H4 H8 H9 H12,1287,0.0134553846154,0.55
+without_sample5,5,optimized_endpoints,4,3,79,20,H1 H4 H8 H12 H13,1287,0.0136553846154,0.55
+without_sample5,5,optimized,4,3,79,20,H1 H4 H8 H12 H13,1287,0.0136553846154,0.55
+repeated,5,equidistant,4,4,80,20,H1 H4 H7 H10 H13,1287,0.0377666666667,0.5
+repeated,5,pca_leverage,4,4,80,20,H6 H7 H9 H10 H11,1287,0.0958494871795,0.15
+repeated,5,section_q95,4,4,80,20,H1 H4 H5 H8 H9,1287,0.0289116666667,0.6
+repeated,5,peak_frequency,4,4,80,20,H1 H4 H5 H8 H12,1287,0.017395,0.7
+repeated,5,optimized_endpoints,4,4,80,20,H1 H4 H8 H12 H13,1287,0.0173,0.75
+repeated,5,optimized,4,4,80,20,H1 H4 H5 H8 H12,1287,0.017395,0.7
+without_sample5,5,equidistant,4,4,80,19,H1 H4 H7 H10 H13,1287,0.0397543859649,0.473684210526
+without_sample5,5,pca_leverage,4,4,80,19,H6 H7 H9 H10 H11,1287,0.077898245614,0.157894736842
+without_sample5,5,section_q95,4,4,80,19,H1 H4 H5 H8 H9,1287,0.0304333333333,0.578947368421
+without_sample5,5,peak_frequency,4,4,80,19,H1 H4 H5 H8 H12,1287,0.0183105263158,0.684210526316
+without_sample5,5,optimized_endpoints,4,4,80,19,H1 H4 H8 H12 H13,1287,0.0182105263158,0.736842105263
+without_sample5,5,optimized,4,4,80,19,H1 H4 H5 H8 H12,1287,0.0183105263158,0.684210526316
+repeated,5,equidistant,4,5,80,20,H1 H4 H7 H10 H13,1287,0.0540033333333,0.25
+repeated,5,pca_leverage,4,5,80,20,H7 H8 H9 H10 H11,1287,0.0331007692308,0.55
+repeated,5,section_q95,4,5,80,20,H1 H5 H7 H8 H11,1287,0.0258466666667,0.6
+repeated,5,peak_frequency,4,5,80,20,H1 H3 H4 H5 H8,1287,0.02844,0.65
+repeated,5,optimized_endpoints,4,5,80,20,H1 H4 H8 H12 H13,1287,0.00580166666667,0.85
+repeated,5,optimized,4,5,80,20,H1 H4 H5 H8 H12,1287,0.010745,0.85
+without_sample5,5,equidistant,4,5,79,20,H1 H4 H7 H10 H13,1287,0.0540033333333,0.25
+without_sample5,5,pca_leverage,4,5,79,20,H7 H8 H9 H10 H11,1287,0.0331007692308,0.55
+without_sample5,5,section_q95,4,5,79,20,H1 H5 H7 H8 H11,1287,0.0258466666667,0.6
+without_sample5,5,peak_frequency,4,5,79,20,H1 H3 H4 H5 H8,1287,0.02844,0.65
+without_sample5,5,optimized_endpoints,4,5,79,20,H1 H4 H8 H12 H13,1287,0.00580166666667,0.85
+without_sample5,5,optimized,4,5,79,20,H1 H4 H5 H8 H12,1287,0.010745,0.85
+repeated,5,equidistant,5,1,80,20,H1 H4 H7 H10 H13,1287,0.0313816666667,0.45
+repeated,5,pca_leverage,5,1,80,20,H7 H8 H9 H10 H11,1287,0.0545070512821,0.35
+repeated,5,section_q95,5,1,80,20,H1 H5 H8 H9 H12,1287,0.007735,0.85
+repeated,5,peak_frequency,5,1,80,20,H1 H4 H5 H8 H12,1287,0.0138183333333,0.75
+repeated,5,optimized_endpoints,5,1,80,20,H1 H4 H8 H12 H13,1287,0.0104233333333,0.75
+repeated,5,optimized,5,1,80,20,H1 H4 H5 H8 H12,1287,0.0138183333333,0.75
+without_sample5,5,equidistant,5,1,79,20,H1 H4 H7 H10 H13,1287,0.0313816666667,0.45
+without_sample5,5,pca_leverage,5,1,79,20,H7 H8 H9 H10 H11,1287,0.0545070512821,0.35
+without_sample5,5,section_q95,5,1,79,20,H1 H5 H8 H9 H12,1287,0.007735,0.85
+without_sample5,5,peak_frequency,5,1,79,20,H1 H4 H5 H8 H12,1287,0.0138183333333,0.75
+without_sample5,5,optimized_endpoints,5,1,79,20,H1 H4 H8 H12 H13,1287,0.0104233333333,0.75
+without_sample5,5,optimized,5,1,79,20,H1 H4 H5 H8 H12,1287,0.0138183333333,0.75
+repeated,5,equidistant,5,2,80,20,H1 H4 H7 H10 H13,1287,0.0443897435897,0.4
+repeated,5,pca_leverage,5,2,80,20,H7 H8 H9 H10 H11,1287,0.0433642307692,0.5
+repeated,5,section_q95,5,2,80,20,H1 H7 H8 H11 H12,1287,0.024695,0.6
+repeated,5,peak_frequency,5,2,80,20,H1 H3 H5 H8 H12,1287,0.0218407692308,0.55
+repeated,5,optimized_endpoints,5,2,80,20,H1 H5 H8 H12 H13,1287,0.0229407692308,0.65
+repeated,5,optimized,5,2,80,20,H1 H4 H5 H8 H12,1287,0.0167257692308,0.65
+without_sample5,5,equidistant,5,2,79,20,H1 H4 H7 H10 H13,1287,0.0443897435897,0.4
+without_sample5,5,pca_leverage,5,2,79,20,H7 H8 H9 H10 H11,1287,0.0433642307692,0.5
+without_sample5,5,section_q95,5,2,79,20,H1 H7 H8 H11 H12,1287,0.024695,0.6
+without_sample5,5,peak_frequency,5,2,79,20,H1 H3 H5 H8 H12,1287,0.0218407692308,0.55
+without_sample5,5,optimized_endpoints,5,2,79,20,H1 H5 H8 H12 H13,1287,0.0229407692308,0.65
+without_sample5,5,optimized,5,2,79,20,H1 H4 H5 H8 H12,1287,0.0167257692308,0.65
+repeated,5,equidistant,5,3,80,20,H1 H4 H7 H10 H13,1287,0.02958,0.3
+repeated,5,pca_leverage,5,3,80,20,H6 H7 H8 H9 H10,1287,0.0655184615385,0.35
+repeated,5,section_q95,5,3,80,20,H1 H5 H8 H11 H12,1287,0.0214933333333,0.55
+repeated,5,peak_frequency,5,3,80,20,H1 H3 H5 H8 H12,1287,0.0122183333333,0.6
+repeated,5,optimized_endpoints,5,3,80,20,H1 H4 H8 H12 H13,1287,0.0145664102564,0.55
+repeated,5,optimized,5,3,80,20,H1 H4 H5 H8 H12,1287,0.0124183333333,0.65
+without_sample5,5,equidistant,5,3,80,19,H1 H4 H7 H10 H13,1287,0.0311368421053,0.263157894737
+without_sample5,5,pca_leverage,5,3,80,19,H6 H7 H8 H9 H10,1287,0.04344048583,0.368421052632
+without_sample5,5,section_q95,5,3,80,19,H1 H5 H8 H11 H12,1287,0.0226245614035,0.526315789474
+without_sample5,5,peak_frequency,5,3,80,19,H1 H3 H5 H8 H12,1287,0.0128614035088,0.578947368421
+without_sample5,5,optimized_endpoints,5,3,80,19,H1 H4 H8 H12 H13,1287,0.0153330634278,0.526315789474
+without_sample5,5,optimized,5,3,80,19,H1 H4 H5 H8 H12,1287,0.0130719298246,0.631578947368
+repeated,5,equidistant,5,4,80,20,H1 H4 H7 H10 H13,1287,0.0328420512821,0.3
+repeated,5,pca_leverage,5,4,80,20,H7 H8 H9 H10 H11,1287,0.0400791025641,0.5
+repeated,5,section_q95,5,4,80,20,H1 H5 H8 H9 H10,1287,0.0247903846154,0.6
+repeated,5,peak_frequency,5,4,80,20,H1 H5 H8 H9 H12,1287,0.0179270512821,0.6
+repeated,5,optimized_endpoints,5,4,80,20,H1 H4 H8 H12 H13,1287,0.0143770512821,0.65
+repeated,5,optimized,5,4,80,20,H1 H4 H5 H8 H12,1287,0.0115820512821,0.7
+without_sample5,5,equidistant,5,4,79,20,H1 H4 H7 H10 H13,1287,0.0328420512821,0.3
+without_sample5,5,pca_leverage,5,4,79,20,H7 H8 H9 H10 H11,1287,0.0400791025641,0.5
+without_sample5,5,section_q95,5,4,79,20,H1 H5 H8 H9 H10,1287,0.0247903846154,0.6
+without_sample5,5,peak_frequency,5,4,79,20,H1 H5 H8 H9 H12,1287,0.0179270512821,0.6
+without_sample5,5,optimized_endpoints,5,4,79,20,H1 H4 H8 H12 H13,1287,0.0143770512821,0.65
+without_sample5,5,optimized,5,4,79,20,H1 H4 H5 H8 H12,1287,0.0115820512821,0.7
+repeated,5,equidistant,5,5,80,20,H1 H4 H7 H10 H13,1287,0.0428438461538,0.25
+repeated,5,pca_leverage,5,5,80,20,H6 H7 H8 H9 H10,1287,0.0455437179487,0.45
+repeated,5,section_q95,5,5,80,20,H1 H4 H5 H7 H8,1287,0.02061,0.55
+repeated,5,peak_frequency,5,5,80,20,H1 H4 H5 H8 H12,1287,0.011065,0.7
+repeated,5,optimized_endpoints,5,5,80,20,H1 H4 H8 H12 H13,1287,0.0199105128205,0.55
+repeated,5,optimized,5,5,80,20,H1 H4 H8 H12 H13,1287,0.0199105128205,0.55
+without_sample5,5,equidistant,5,5,79,20,H1 H4 H7 H10 H13,1287,0.0428438461538,0.25
+without_sample5,5,pca_leverage,5,5,79,20,H6 H7 H8 H9 H10,1287,0.0455437179487,0.45
+without_sample5,5,section_q95,5,5,79,20,H1 H4 H5 H7 H8,1287,0.02061,0.55
+without_sample5,5,peak_frequency,5,5,79,20,H1 H4 H5 H8 H12,1287,0.011065,0.7
+without_sample5,5,optimized_endpoints,5,5,79,20,H1 H4 H8 H12 H13,1287,0.0199105128205,0.55
+without_sample5,5,optimized,5,5,79,20,H1 H4 H8 H12 H13,1287,0.0199105128205,0.55
+id_blocks,5,equidistant,1,1,80,20,H1 H4 H7 H10 H13,1287,0.0391905128205,0.2
+id_blocks,5,pca_leverage,1,1,80,20,H6 H7 H9 H10 H11,1287,0.0815912820513,0.1
+id_blocks,5,section_q95,1,1,80,20,H1 H4 H5 H8 H9,1287,0.0161366666667,0.65
+id_blocks,5,peak_frequency,1,1,80,20,H1 H4 H5 H8 H12,1287,0.00871166666667,0.75
+id_blocks,5,optimized_endpoints,1,1,80,20,H1 H4 H8 H12 H13,1287,0.00431358974359,0.7
+id_blocks,5,optimized,1,1,80,20,H1 H4 H5 H8 H12,1287,0.00871166666667,0.75
+id_blocks,5,equidistant,1,2,80,20,H1 H4 H7 H10 H13,1287,0.0368047435897,0.3
+id_blocks,5,pca_leverage,1,2,80,20,H7 H8 H9 H10 H11,1287,0.0560157692308,0.35
+id_blocks,5,section_q95,1,2,80,20,H1 H4 H5 H8 H9,1287,0.0101333333333,0.75
+id_blocks,5,peak_frequency,1,2,80,20,H1 H3 H5 H8 H12,1287,0.00918,0.75
+id_blocks,5,optimized_endpoints,1,2,80,20,H1 H4 H8 H12 H13,1287,0.010025,0.7
+id_blocks,5,optimized,1,2,80,20,H1 H4 H8 H12 H13,1287,0.010025,0.7
+id_blocks,5,equidistant,1,3,80,20,H1 H4 H7 H10 H13,1287,0.0256903846154,0.6
+id_blocks,5,pca_leverage,1,3,80,20,H6 H7 H8 H9 H10,1287,0.0710616666667,0.2
+id_blocks,5,section_q95,1,3,80,20,H1 H5 H8 H10 H12,1287,0.0282120512821,0.65
+id_blocks,5,peak_frequency,1,3,80,20,H1 H4 H5 H8 H12,1287,0.0186470512821,0.65
+id_blocks,5,optimized_endpoints,1,3,80,20,H1 H5 H8 H12 H13,1287,0.0204770512821,0.7
+id_blocks,5,optimized,1,3,80,20,H1 H4 H5 H8 H12,1287,0.0186470512821,0.65
+id_blocks,5,equidistant,1,4,80,20,H1 H4 H7 H10 H13,1287,0.04339,0.2
+id_blocks,5,pca_leverage,1,4,80,20,H7 H8 H9 H10 H11,1287,0.03306,0.35
+id_blocks,5,section_q95,1,4,80,20,H1 H4 H5 H7 H8,1287,0.0296807692308,0.45
+id_blocks,5,peak_frequency,1,4,80,20,H1 H4 H5 H8 H12,1287,0.0188057692308,0.6
+id_blocks,5,optimized_endpoints,1,4,80,20,H1 H4 H8 H12 H13,1287,0.0210624358974,0.5
+id_blocks,5,optimized,1,4,80,20,H1 H4 H5 H8 H12,1287,0.0188057692308,0.6
+id_blocks,5,equidistant,1,5,80,20,H1 H4 H7 H10 H13,1287,0.0359616666667,0.4
+id_blocks,5,pca_leverage,1,5,80,20,H7 H8 H9 H10 H11,1287,0.0473120512821,0.55
+id_blocks,5,section_q95,1,5,80,20,H1 H5 H8 H12 H13,1287,0.024905,0.5
+id_blocks,5,peak_frequency,1,5,80,20,H1 H3 H5 H8 H12,1287,0.019155,0.55
+id_blocks,5,optimized_endpoints,1,5,80,20,H1 H4 H8 H12 H13,1287,0.021545,0.6
+id_blocks,5,optimized,1,5,80,20,H1 H4 H8 H12 H13,1287,0.021545,0.6
+repeated,7,equidistant,1,1,80,20,H1 H3 H5 H7 H9 H11 H13,1716,0.018835,0.65
+repeated,7,pca_leverage,1,1,80,20,H5 H6 H7 H8 H9 H10 H11,1716,0.0297919230769,0.6
+repeated,7,section_q95,1,1,80,20,H1 H5 H7 H8 H9 H12 H13,1716,0.0177057692308,0.6
+repeated,7,peak_frequency,1,1,80,20,H1 H3 H4 H5 H8 H9 H12,1716,0.0142870512821,0.75
+repeated,7,optimized_endpoints,1,1,80,20,H1 H4 H6 H8 H11 H12 H13,1716,0.0249070512821,0.4
+repeated,7,optimized,1,1,80,20,H1 H4 H6 H8 H11 H12 H13,1716,0.0249070512821,0.4
+without_sample5,7,equidistant,1,1,79,20,H1 H3 H5 H7 H9 H11 H13,1716,0.018835,0.65
+without_sample5,7,pca_leverage,1,1,79,20,H4 H5 H6 H7 H8 H9 H10,1716,0.0244788461538,0.65
+without_sample5,7,section_q95,1,1,79,20,H1 H5 H7 H8 H9 H12 H13,1716,0.0177057692308,0.6
+without_sample5,7,peak_frequency,1,1,79,20,H1 H3 H4 H5 H8 H9 H12,1716,0.0142870512821,0.75
+without_sample5,7,optimized_endpoints,1,1,79,20,H1 H4 H6 H8 H11 H12 H13,1716,0.0249070512821,0.4
+without_sample5,7,optimized,1,1,79,20,H1 H4 H6 H8 H11 H12 H13,1716,0.0249070512821,0.4
+repeated,7,equidistant,1,2,80,20,H1 H3 H5 H7 H9 H11 H13,1716,0.0413208974359,0.25
+repeated,7,pca_leverage,1,2,80,20,H5 H6 H7 H8 H9 H10 H11,1716,0.0440802564103,0.5
+repeated,7,section_q95,1,2,80,20,H1 H4 H5 H7 H8 H11 H12,1716,0.00525833333333,0.85
+repeated,7,peak_frequency,1,2,80,20,H1 H3 H4 H5 H8 H9 H12,1716,0.00766538461538,0.85
+repeated,7,optimized_endpoints,1,2,80,20,H1 H3 H4 H5 H8 H12 H13,1716,0.00822371794872,0.8
+repeated,7,optimized,1,2,80,20,H1 H3 H4 H5 H8 H12 H13,1716,0.00822371794872,0.8
+without_sample5,7,equidistant,1,2,80,19,H1 H3 H5 H7 H9 H11 H13,1716,0.0434956815115,0.210526315789
+without_sample5,7,pca_leverage,1,2,80,19,H5 H6 H7 H8 H9 H10 H11,1716,0.0234043184885,0.526315789474
+without_sample5,7,section_q95,1,2,80,19,H1 H4 H5 H7 H8 H11 H12,1716,0.0055350877193,0.842105263158
+without_sample5,7,peak_frequency,1,2,80,19,H1 H3 H4 H5 H8 H9 H12,1716,0.00806882591093,0.842105263158
+without_sample5,7,optimized_endpoints,1,2,80,19,H1 H3 H4 H5 H8 H12 H13,1716,0.00865654520918,0.789473684211
+without_sample5,7,optimized,1,2,80,19,H1 H3 H4 H5 H8 H12 H13,1716,0.00865654520918,0.789473684211
+repeated,7,equidistant,1,3,80,20,H1 H3 H5 H7 H9 H11 H13,1716,0.0210916666667,0.55
+repeated,7,pca_leverage,1,3,80,20,H6 H7 H8 H9 H10 H11 H13,1716,0.0520307692308,0.4
+repeated,7,section_q95,1,3,80,20,H1 H4 H5 H7 H8 H9 H11,1716,0.0135916666667,0.65
+repeated,7,peak_frequency,1,3,80,20,H1 H3 H4 H5 H8 H9 H12,1716,0.00401666666667,0.85
+repeated,7,optimized_endpoints,1,3,80,20,H1 H4 H5 H8 H11 H12 H13,1716,0.00680833333333,0.7
+repeated,7,optimized,1,3,80,20,H1 H4 H5 H8 H11 H12 H13,1716,0.00680833333333,0.7
+without_sample5,7,equidistant,1,3,79,20,H1 H3 H5 H7 H9 H11 H13,1716,0.0210916666667,0.55
+without_sample5,7,pca_leverage,1,3,79,20,H6 H7 H8 H9 H10 H11 H13,1716,0.0520307692308,0.4
+without_sample5,7,section_q95,1,3,79,20,H1 H4 H5 H7 H8 H9 H11,1716,0.0135916666667,0.65
+without_sample5,7,peak_frequency,1,3,79,20,H1 H3 H4 H5 H8 H9 H12,1716,0.00401666666667,0.85
+without_sample5,7,optimized_endpoints,1,3,79,20,H1 H4 H5 H8 H11 H12 H13,1716,0.00680833333333,0.7
+without_sample5,7,optimized,1,3,79,20,H1 H4 H5 H8 H11 H12 H13,1716,0.00680833333333,0.7
+repeated,7,equidistant,1,4,80,20,H1 H3 H5 H7 H9 H11 H13,1716,0.0224862820513,0.5
+repeated,7,pca_leverage,1,4,80,20,H6 H7 H8 H9 H10 H11 H13,1716,0.0393720512821,0.6
+repeated,7,section_q95,1,4,80,20,H1 H5 H7 H8 H9 H11 H12,1716,0.02077,0.7
+repeated,7,peak_frequency,1,4,80,20,H1 H3 H4 H5 H8 H9 H12,1716,0.0074,0.8
+repeated,7,optimized_endpoints,1,4,80,20,H1 H4 H5 H8 H11 H12 H13,1716,0.00481666666667,0.85
+repeated,7,optimized,1,4,80,20,H1 H4 H5 H8 H11 H12 H13,1716,0.00481666666667,0.85
+without_sample5,7,equidistant,1,4,79,20,H1 H3 H5 H7 H9 H11 H13,1716,0.0224862820513,0.5
+without_sample5,7,pca_leverage,1,4,79,20,H6 H7 H8 H9 H10 H11 H13,1716,0.0393720512821,0.6
+without_sample5,7,section_q95,1,4,79,20,H1 H5 H7 H8 H9 H11 H12,1716,0.02077,0.7
+without_sample5,7,peak_frequency,1,4,79,20,H1 H3 H4 H5 H8 H9 H12,1716,0.0074,0.8
+without_sample5,7,optimized_endpoints,1,4,79,20,H1 H4 H5 H8 H11 H12 H13,1716,0.00481666666667,0.85
+without_sample5,7,optimized,1,4,79,20,H1 H4 H5 H8 H11 H12 H13,1716,0.00481666666667,0.85
+repeated,7,equidistant,1,5,80,20,H1 H3 H5 H7 H9 H11 H13,1716,0.0176497435897,0.45
+repeated,7,pca_leverage,1,5,80,20,H5 H6 H7 H8 H9 H10 H11,1716,0.0238187179487,0.6
+repeated,7,section_q95,1,5,80,20,H1 H4 H5 H8 H9 H10 H12,1716,0.0110433333333,0.75
+repeated,7,peak_frequency,1,5,80,20,H1 H3 H4 H5 H8 H9 H12,1716,0.0117183333333,0.8
+repeated,7,optimized_endpoints,1,5,80,20,H1 H3 H4 H5 H8 H12 H13,1716,0.008175,0.85
+repeated,7,optimized,1,5,80,20,H1 H3 H4 H5 H8 H12 H13,1716,0.008175,0.85
+without_sample5,7,equidistant,1,5,79,20,H1 H3 H5 H7 H9 H11 H13,1716,0.0176497435897,0.45
+without_sample5,7,pca_leverage,1,5,79,20,H5 H6 H7 H8 H9 H10 H11,1716,0.0238187179487,0.6
+without_sample5,7,section_q95,1,5,79,20,H1 H4 H5 H8 H9 H10 H12,1716,0.0110433333333,0.75
+without_sample5,7,peak_frequency,1,5,79,20,H1 H3 H4 H5 H8 H9 H12,1716,0.0117183333333,0.8
+without_sample5,7,optimized_endpoints,1,5,79,20,H1 H3 H4 H5 H8 H12 H13,1716,0.008175,0.85
+without_sample5,7,optimized,1,5,79,20,H1 H3 H4 H5 H8 H12 H13,1716,0.008175,0.85
+repeated,7,equidistant,2,1,80,20,H1 H3 H5 H7 H9 H11 H13,1716,0.033673974359,0.4
+repeated,7,pca_leverage,2,1,80,20,H5 H6 H7 H8 H9 H10 H11,1716,0.0378934615385,0.45
+repeated,7,section_q95,2,1,80,20,H1 H4 H5 H7 H8 H9 H10,1716,0.0221853846154,0.65
+repeated,7,peak_frequency,2,1,80,20,H1 H3 H4 H5 H8 H9 H12,1716,0.00434038461538,0.9
+repeated,7,optimized_endpoints,2,1,80,20,H1 H3 H4 H5 H8 H12 H13,1716,0.00490705128205,0.85
+repeated,7,optimized,2,1,80,20,H1 H3 H4 H5 H8 H12 H13,1716,0.00490705128205,0.85
+without_sample5,7,equidistant,2,1,79,20,H1 H3 H5 H7 H9 H11 H13,1716,0.033673974359,0.4
+without_sample5,7,pca_leverage,2,1,79,20,H5 H6 H7 H8 H9 H10 H11,1716,0.0378934615385,0.45
+without_sample5,7,section_q95,2,1,79,20,H1 H4 H5 H7 H8 H9 H10,1716,0.0221853846154,0.65
+without_sample5,7,peak_frequency,2,1,79,20,H1 H3 H4 H5 H8 H9 H12,1716,0.00434038461538,0.9
+without_sample5,7,optimized_endpoints,2,1,79,20,H1 H3 H4 H5 H8 H12 H13,1716,0.00490705128205,0.85
+without_sample5,7,optimized,2,1,79,20,H1 H3 H4 H5 H8 H12 H13,1716,0.00490705128205,0.85
+repeated,7,equidistant,2,2,80,20,H1 H3 H5 H7 H9 H11 H13,1716,0.03168,0.35
+repeated,7,pca_leverage,2,2,80,20,H5 H6 H7 H8 H9 H10 H11,1716,0.023595,0.65
+repeated,7,section_q95,2,2,80,20,H1 H5 H7 H8 H11 H12 H13,1716,0.0291,0.45
+repeated,7,peak_frequency,2,2,80,20,H1 H3 H5 H8 H9 H12 H13,1716,0.020665,0.5
+repeated,7,optimized_endpoints,2,2,80,20,H1 H3 H5 H8 H11 H12 H13,1716,0.01994,0.5
+repeated,7,optimized,2,2,80,20,H1 H3 H5 H8 H11 H12 H13,1716,0.01994,0.5
+without_sample5,7,equidistant,2,2,79,20,H1 H3 H5 H7 H9 H11 H13,1716,0.03168,0.35
+without_sample5,7,pca_leverage,2,2,79,20,H5 H6 H7 H8 H9 H10 H11,1716,0.023595,0.65
+without_sample5,7,section_q95,2,2,79,20,H1 H5 H7 H8 H11 H12 H13,1716,0.0291,0.45
+without_sample5,7,peak_frequency,2,2,79,20,H1 H3 H5 H8 H9 H12 H13,1716,0.020665,0.5
+without_sample5,7,optimized_endpoints,2,2,79,20,H1 H3 H5 H8 H11 H12 H13,1716,0.01994,0.5
+without_sample5,7,optimized,2,2,79,20,H1 H3 H5 H8 H11 H12 H13,1716,0.01994,0.5
+repeated,7,equidistant,2,3,80,20,H1 H3 H5 H7 H9 H11 H13,1716,0.0134833333333,0.6
+repeated,7,pca_leverage,2,3,80,20,H5 H6 H7 H8 H9 H10 H11,1716,0.0310144871795,0.5
+repeated,7,section_q95,2,3,80,20,H1 H4 H5 H8 H9 H10 H11,1716,0.024185,0.65
+repeated,7,peak_frequency,2,3,80,20,H1 H3 H4 H5 H8 H9 H12,1716,0.01746,0.65
+repeated,7,optimized_endpoints,2,3,80,20,H1 H3 H4 H5 H8 H12 H13,1716,0.0118,0.7
+repeated,7,optimized,2,3,80,20,H1 H3 H4 H5 H8 H12 H13,1716,0.0118,0.7
+without_sample5,7,equidistant,2,3,79,20,H1 H3 H5 H7 H9 H11 H13,1716,0.0134833333333,0.6
+without_sample5,7,pca_leverage,2,3,79,20,H6 H7 H8 H9 H10 H11 H13,1716,0.0381628205128,0.5
+without_sample5,7,section_q95,2,3,79,20,H1 H4 H5 H8 H9 H10 H12,1716,0.01731,0.7
+without_sample5,7,peak_frequency,2,3,79,20,H1 H3 H4 H5 H8 H9 H12,1716,0.01746,0.65
+without_sample5,7,optimized_endpoints,2,3,79,20,H1 H3 H4 H5 H8 H12 H13,1716,0.0118,0.7
+without_sample5,7,optimized,2,3,79,20,H1 H3 H4 H5 H8 H12 H13,1716,0.0118,0.7
+repeated,7,equidistant,2,4,80,20,H1 H3 H5 H7 H9 H11 H13,1716,0.0301296153846,0.3
+repeated,7,pca_leverage,2,4,80,20,H4 H6 H7 H8 H9 H10 H11,1716,0.0559661538462,0.65
+repeated,7,section_q95,2,4,80,20,H1 H5 H7 H8 H9 H10 H12,1716,0.0208534615385,0.8
+repeated,7,peak_frequency,2,4,80,20,H1 H3 H4 H5 H8 H9 H12,1716,0.00622,0.95
+repeated,7,optimized_endpoints,2,4,80,20,H1 H4 H5 H8 H11 H12 H13,1716,0.00495,0.95
+repeated,7,optimized,2,4,80,20,H1 H4 H5 H8 H11 H12 H13,1716,0.00495,0.95
+without_sample5,7,equidistant,2,4,80,19,H1 H3 H5 H7 H9 H11 H13,1716,0.0317153846154,0.263157894737
+without_sample5,7,pca_leverage,2,4,80,19,H4 H6 H7 H8 H9 H10 H11,1716,0.0359157894737,0.684210526316
+without_sample5,7,section_q95,2,4,80,19,H1 H5 H7 H8 H9 H10 H12,1716,0.0219510121457,0.789473684211
+without_sample5,7,peak_frequency,2,4,80,19,H1 H3 H4 H5 H8 H9 H12,1716,0.00654736842105,0.947368421053
+without_sample5,7,optimized_endpoints,2,4,80,19,H1 H4 H5 H8 H11 H12 H13,1716,0.00521052631579,0.947368421053
+without_sample5,7,optimized,2,4,80,19,H1 H4 H5 H8 H11 H12 H13,1716,0.00521052631579,0.947368421053
+repeated,7,equidistant,2,5,80,20,H1 H3 H5 H7 H9 H11 H13,1716,0.0124166666667,0.75
+repeated,7,pca_leverage,2,5,80,20,H4 H6 H7 H8 H9 H10 H11,1716,0.0384711538462,0.4
+repeated,7,section_q95,2,5,80,20,H1 H5 H7 H8 H9 H11 H12,1716,0.00659038461538,0.75
+repeated,7,peak_frequency,2,5,80,20,H1 H4 H5 H8 H9 H10 H12,1716,0.0100224358974,0.65
+repeated,7,optimized_endpoints,2,5,80,20,H1 H4 H5 H8 H11 H12 H13,1716,0.0100337179487,0.6
+repeated,7,optimized,2,5,80,20,H1 H4 H5 H8 H11 H12 H13,1716,0.0100337179487,0.6
+without_sample5,7,equidistant,2,5,79,20,H1 H3 H5 H7 H9 H11 H13,1716,0.0124166666667,0.75
+without_sample5,7,pca_leverage,2,5,79,20,H4 H6 H7 H8 H9 H10 H11,1716,0.0384711538462,0.4
+without_sample5,7,section_q95,2,5,79,20,H1 H5 H7 H8 H9 H11 H12,1716,0.00659038461538,0.75
+without_sample5,7,peak_frequency,2,5,79,20,H1 H4 H5 H8 H9 H10 H12,1716,0.0100224358974,0.65
+without_sample5,7,optimized_endpoints,2,5,79,20,H1 H4 H5 H8 H11 H12 H13,1716,0.0100337179487,0.6
+without_sample5,7,optimized,2,5,79,20,H1 H4 H5 H8 H11 H12 H13,1716,0.0100337179487,0.6
+repeated,7,equidistant,3,1,80,20,H1 H3 H5 H7 H9 H11 H13,1716,0.022235,0.5
+repeated,7,pca_leverage,3,1,80,20,H5 H6 H7 H8 H9 H10 H11,1716,0.0269426923077,0.7
+repeated,7,section_q95,3,1,80,20,H1 H5 H7 H8 H9 H11 H12,1716,0.013335,0.7
+repeated,7,peak_frequency,3,1,80,20,H1 H3 H4 H5 H8 H9 H12,1716,0.0127666666667,0.75
+repeated,7,optimized_endpoints,3,1,80,20,H1 H3 H4 H8 H11 H12 H13,1716,0.0222833333333,0.55
+repeated,7,optimized,3,1,80,20,H1 H3 H4 H8 H11 H12 H13,1716,0.0222833333333,0.55
+without_sample5,7,equidistant,3,1,79,20,H1 H3 H5 H7 H9 H11 H13,1716,0.022235,0.5
+without_sample5,7,pca_leverage,3,1,79,20,H5 H6 H7 H8 H9 H10 H11,1716,0.0269426923077,0.7
+without_sample5,7,section_q95,3,1,79,20,H1 H5 H7 H8 H9 H11 H12,1716,0.013335,0.7
+without_sample5,7,peak_frequency,3,1,79,20,H1 H3 H4 H5 H8 H9 H12,1716,0.0127666666667,0.75
+without_sample5,7,optimized_endpoints,3,1,79,20,H1 H3 H4 H8 H11 H12 H13,1716,0.0222833333333,0.55
+without_sample5,7,optimized,3,1,79,20,H1 H3 H4 H8 H11 H12 H13,1716,0.0222833333333,0.55
+repeated,7,equidistant,3,2,80,20,H1 H3 H5 H7 H9 H11 H13,1716,0.0280423076923,0.5
+repeated,7,pca_leverage,3,2,80,20,H6 H7 H8 H9 H10 H11 H12,1716,0.0345294871795,0.5
+repeated,7,section_q95,3,2,80,20,H1 H4 H5 H7 H8 H11 H12,1716,0.0148466666667,0.7
+repeated,7,peak_frequency,3,2,80,20,H1 H3 H4 H5 H8 H9 H12,1716,0.01268,0.8
+repeated,7,optimized_endpoints,3,2,80,20,H1 H4 H5 H8 H11 H12 H13,1716,0.00905166666667,0.75
+repeated,7,optimized,3,2,80,20,H1 H4 H5 H8 H11 H12 H13,1716,0.00905166666667,0.75
+without_sample5,7,equidistant,3,2,79,20,H1 H3 H5 H7 H9 H11 H13,1716,0.0280423076923,0.5
+without_sample5,7,pca_leverage,3,2,79,20,H6 H7 H8 H9 H10 H11 H13,1716,0.0349094871795,0.45
+without_sample5,7,section_q95,3,2,79,20,H1 H4 H5 H7 H8 H9 H12,1716,0.01358,0.75
+without_sample5,7,peak_frequency,3,2,79,20,H1 H3 H4 H5 H8 H9 H12,1716,0.01268,0.8
+without_sample5,7,optimized_endpoints,3,2,79,20,H1 H4 H5 H8 H11 H12 H13,1716,0.00905166666667,0.75
+without_sample5,7,optimized,3,2,79,20,H1 H4 H5 H8 H11 H12 H13,1716,0.00905166666667,0.75
+repeated,7,equidistant,3,3,80,20,H1 H3 H5 H7 H9 H11 H13,1716,0.029925,0.4
+repeated,7,pca_leverage,3,3,80,20,H5 H6 H7 H8 H9 H10 H11,1716,0.0254633333333,0.5
+repeated,7,section_q95,3,3,80,20,H1 H5 H7 H8 H11 H12 H13,1716,0.01706,0.75
+repeated,7,peak_frequency,3,3,80,20,H1 H3 H4 H5 H8 H9 H12,1716,0.00557243589744,0.85
+repeated,7,optimized_endpoints,3,3,80,20,H1 H4 H5 H8 H10 H12 H13,1716,0.00867743589744,0.75
+repeated,7,optimized,3,3,80,20,H1 H4 H5 H8 H10 H12 H13,1716,0.00867743589744,0.75
+without_sample5,7,equidistant,3,3,79,20,H1 H3 H5 H7 H9 H11 H13,1716,0.029925,0.4
+without_sample5,7,pca_leverage,3,3,79,20,H5 H6 H7 H8 H9 H10 H11,1716,0.0254633333333,0.5
+without_sample5,7,section_q95,3,3,79,20,H1 H5 H7 H8 H11 H12 H13,1716,0.01706,0.75
+without_sample5,7,peak_frequency,3,3,79,20,H1 H3 H4 H5 H8 H9 H12,1716,0.00557243589744,0.85
+without_sample5,7,optimized_endpoints,3,3,79,20,H1 H4 H5 H8 H10 H12 H13,1716,0.00867743589744,0.75
+without_sample5,7,optimized,3,3,79,20,H1 H4 H5 H8 H10 H12 H13,1716,0.00867743589744,0.75
+repeated,7,equidistant,3,4,80,20,H1 H3 H5 H7 H9 H11 H13,1716,0.01893,0.35
+repeated,7,pca_leverage,3,4,80,20,H5 H6 H7 H8 H9 H10 H11,1716,0.0570601282051,0.45
+repeated,7,section_q95,3,4,80,20,H1 H5 H7 H8 H9 H10 H12,1716,0.0118517948718,0.7
+repeated,7,peak_frequency,3,4,80,20,H1 H3 H4 H5 H8 H9 H12,1716,0.00921833333333,0.8
+repeated,7,optimized_endpoints,3,4,80,20,H1 H4 H5 H8 H11 H12 H13,1716,0.004225,0.9
+repeated,7,optimized,3,4,80,20,H1 H3 H4 H5 H8 H11 H12,1716,0.01211,0.8
+without_sample5,7,equidistant,3,4,80,19,H1 H3 H5 H7 H9 H11 H13,1716,0.0199263157895,0.315789473684
+without_sample5,7,pca_leverage,3,4,80,19,H5 H6 H7 H8 H9 H10 H11,1716,0.0370673414305,0.473684210526
+without_sample5,7,section_q95,3,4,80,19,H1 H5 H7 H8 H9 H10 H12,1716,0.0124755735493,0.684210526316
+without_sample5,7,peak_frequency,3,4,80,19,H1 H3 H4 H5 H8 H9 H12,1716,0.00970350877193,0.789473684211
+without_sample5,7,optimized_endpoints,3,4,80,19,H1 H4 H5 H8 H11 H12 H13,1716,0.00444736842105,0.894736842105
+without_sample5,7,optimized,3,4,80,19,H1 H3 H4 H5 H8 H11 H12,1716,0.0127473684211,0.789473684211
+repeated,7,equidistant,3,5,80,20,H1 H3 H5 H7 H9 H11 H13,1716,0.0222512820513,0.65
+repeated,7,pca_leverage,3,5,80,20,H6 H7 H8 H9 H10 H11 H13,1716,0.0474030769231,0.45
+repeated,7,section_q95,3,5,80,20,H1 H4 H5 H7 H8 H9 H10,1716,0.0229287179487,0.65
+repeated,7,peak_frequency,3,5,80,20,H1 H3 H4 H5 H8 H12 H13,1716,0.00788333333333,0.7
+repeated,7,optimized_endpoints,3,5,80,20,H1 H4 H5 H8 H10 H12 H13,1716,0.0135237179487,0.65
+repeated,7,optimized,3,5,80,20,H1 H4 H5 H8 H10 H12 H13,1716,0.0135237179487,0.65
+without_sample5,7,equidistant,3,5,79,20,H1 H3 H5 H7 H9 H11 H13,1716,0.0222512820513,0.65
+without_sample5,7,pca_leverage,3,5,79,20,H6 H7 H8 H9 H10 H11 H13,1716,0.0474030769231,0.45
+without_sample5,7,section_q95,3,5,79,20,H1 H4 H5 H7 H8 H9 H10,1716,0.0229287179487,0.65
+without_sample5,7,peak_frequency,3,5,79,20,H1 H3 H4 H5 H8 H12 H13,1716,0.00788333333333,0.7
+without_sample5,7,optimized_endpoints,3,5,79,20,H1 H4 H5 H8 H10 H12 H13,1716,0.0135237179487,0.65
+without_sample5,7,optimized,3,5,79,20,H1 H4 H5 H8 H10 H12 H13,1716,0.0135237179487,0.65
+repeated,7,equidistant,4,1,80,20,H1 H3 H5 H7 H9 H11 H13,1716,0.0105580769231,0.75
+repeated,7,pca_leverage,4,1,80,20,H5 H6 H7 H8 H9 H10 H11,1716,0.0310501282051,0.55
+repeated,7,section_q95,4,1,80,20,H1 H5 H8 H9 H10 H11 H12,1716,0.0283821794872,0.55
+repeated,7,peak_frequency,4,1,80,20,H1 H4 H5 H8 H9 H12 H13,1716,0.0202941025641,0.5
+repeated,7,optimized_endpoints,4,1,80,20,H1 H4 H5 H8 H11 H12 H13,1716,0.0190370512821,0.5
+repeated,7,optimized,4,1,80,20,H1 H4 H5 H8 H11 H12 H13,1716,0.0190370512821,0.5
+without_sample5,7,equidistant,4,1,79,20,H1 H3 H5 H7 H9 H11 H13,1716,0.0105580769231,0.75
+without_sample5,7,pca_leverage,4,1,79,20,H5 H6 H7 H8 H9 H10 H11,1716,0.0310501282051,0.55
+without_sample5,7,section_q95,4,1,79,20,H1 H5 H8 H9 H10 H11 H12,1716,0.0283821794872,0.55
+without_sample5,7,peak_frequency,4,1,79,20,H1 H4 H5 H8 H9 H12 H13,1716,0.0202941025641,0.5
+without_sample5,7,optimized_endpoints,4,1,79,20,H1 H4 H5 H8 H11 H12 H13,1716,0.0190370512821,0.5
+without_sample5,7,optimized,4,1,79,20,H1 H4 H5 H8 H11 H12 H13,1716,0.0190370512821,0.5
+repeated,7,equidistant,4,2,80,20,H1 H3 H5 H7 H9 H11 H13,1716,0.0279847435897,0.4
+repeated,7,pca_leverage,4,2,80,20,H4 H6 H7 H8 H9 H10 H11,1716,0.0342756410256,0.7
+repeated,7,section_q95,4,2,80,20,H1 H5 H6 H7 H8 H9 H12,1716,0.017275,0.7
+repeated,7,peak_frequency,4,2,80,20,H1 H3 H4 H5 H8 H9 H12,1716,0.00695,0.85
+repeated,7,optimized_endpoints,4,2,80,20,H1 H3 H5 H8 H10 H12 H13,1716,0.0154266666667,0.65
+repeated,7,optimized,4,2,80,20,H1 H3 H5 H8 H10 H12 H13,1716,0.0154266666667,0.65
+without_sample5,7,equidistant,4,2,79,20,H1 H3 H5 H7 H9 H11 H13,1716,0.0279847435897,0.4
+without_sample5,7,pca_leverage,4,2,79,20,H5 H6 H7 H8 H9 H10 H11,1716,0.038713974359,0.55
+without_sample5,7,section_q95,4,2,79,20,H1 H5 H6 H7 H8 H9 H12,1716,0.017275,0.7
+without_sample5,7,peak_frequency,4,2,79,20,H1 H3 H4 H5 H8 H9 H12,1716,0.00695,0.85
+without_sample5,7,optimized_endpoints,4,2,79,20,H1 H3 H5 H8 H10 H12 H13,1716,0.0154266666667,0.65
+without_sample5,7,optimized,4,2,79,20,H1 H3 H5 H8 H10 H12 H13,1716,0.0154266666667,0.65
+repeated,7,equidistant,4,3,80,20,H1 H3 H5 H7 H9 H11 H13,1716,0.02312,0.45
+repeated,7,pca_leverage,4,3,80,20,H5 H6 H7 H8 H9 H10 H11,1716,0.017651025641,0.65
+repeated,7,section_q95,4,3,80,20,H1 H4 H7 H8 H9 H10 H12,1716,0.0124553846154,0.6
+repeated,7,peak_frequency,4,3,80,20,H1 H3 H4 H5 H8 H9 H12,1716,0.00399038461538,0.85
+repeated,7,optimized_endpoints,4,3,80,20,H1 H4 H5 H8 H10 H12 H13,1716,0.00541538461538,0.85
+repeated,7,optimized,4,3,80,20,H1 H4 H5 H8 H10 H12 H13,1716,0.00541538461538,0.85
+without_sample5,7,equidistant,4,3,79,20,H1 H3 H5 H7 H9 H11 H13,1716,0.02312,0.45
+without_sample5,7,pca_leverage,4,3,79,20,H5 H6 H7 H8 H9 H10 H11,1716,0.017651025641,0.65
+without_sample5,7,section_q95,4,3,79,20,H1 H4 H7 H8 H9 H10 H12,1716,0.0124553846154,0.6
+without_sample5,7,peak_frequency,4,3,79,20,H1 H3 H4 H5 H8 H9 H12,1716,0.00399038461538,0.85
+without_sample5,7,optimized_endpoints,4,3,79,20,H1 H4 H5 H8 H10 H12 H13,1716,0.00541538461538,0.85
+without_sample5,7,optimized,4,3,79,20,H1 H4 H5 H8 H10 H12 H13,1716,0.00541538461538,0.85
+repeated,7,equidistant,4,4,80,20,H1 H3 H5 H7 H9 H11 H13,1716,0.0224775641026,0.55
+repeated,7,pca_leverage,4,4,80,20,H5 H6 H7 H8 H9 H10 H11,1716,0.0713328205128,0.35
+repeated,7,section_q95,4,4,80,20,H1 H4 H5 H8 H9 H10 H12,1716,0.012045,0.8
+repeated,7,peak_frequency,4,4,80,20,H1 H3 H4 H5 H8 H9 H12,1716,0.015895,0.75
+repeated,7,optimized_endpoints,4,4,80,20,H1 H3 H4 H5 H8 H12 H13,1716,0.0096,0.8
+repeated,7,optimized,4,4,80,20,H1 H3 H4 H5 H8 H12 H13,1716,0.0096,0.8
+without_sample5,7,equidistant,4,4,80,19,H1 H3 H5 H7 H9 H11 H13,1716,0.0236605937922,0.526315789474
+without_sample5,7,pca_leverage,4,4,80,19,H5 H6 H7 H8 H9 H10 H11,1716,0.0520912280702,0.368421052632
+without_sample5,7,section_q95,4,4,80,19,H1 H4 H5 H8 H9 H10 H12,1716,0.0126789473684,0.789473684211
+without_sample5,7,peak_frequency,4,4,80,19,H1 H3 H4 H5 H8 H9 H12,1716,0.0167315789474,0.736842105263
+without_sample5,7,optimized_endpoints,4,4,80,19,H1 H3 H4 H5 H8 H12 H13,1716,0.0101052631579,0.789473684211
+without_sample5,7,optimized,4,4,80,19,H1 H3 H4 H5 H8 H12 H13,1716,0.0101052631579,0.789473684211
+repeated,7,equidistant,4,5,80,20,H1 H3 H5 H7 H9 H11 H13,1716,0.0372432051282,0.25
+repeated,7,pca_leverage,4,5,80,20,H7 H8 H9 H10 H11 H12 H13,1716,0.0171374358974,0.8
+repeated,7,section_q95,4,5,80,20,H1 H5 H6 H7 H8 H11 H12,1716,0.0149016666667,0.8
+repeated,7,peak_frequency,4,5,80,20,H1 H3 H4 H5 H8 H9 H12,1716,0.00570333333333,0.9
+repeated,7,optimized_endpoints,4,5,80,20,H1 H4 H5 H8 H11 H12 H13,1716,0.00307666666667,0.9
+repeated,7,optimized,4,5,80,20,H1 H3 H4 H5 H8 H11 H12,1716,0.0105616666667,0.85
+without_sample5,7,equidistant,4,5,79,20,H1 H3 H5 H7 H9 H11 H13,1716,0.0372432051282,0.25
+without_sample5,7,pca_leverage,4,5,79,20,H6 H7 H8 H9 H10 H11 H13,1716,0.0295324358974,0.6
+without_sample5,7,section_q95,4,5,79,20,H1 H5 H6 H7 H8 H11 H12,1716,0.0149016666667,0.8
+without_sample5,7,peak_frequency,4,5,79,20,H1 H3 H4 H5 H8 H9 H12,1716,0.00570333333333,0.9
+without_sample5,7,optimized_endpoints,4,5,79,20,H1 H4 H5 H8 H11 H12 H13,1716,0.00307666666667,0.9
+without_sample5,7,optimized,4,5,79,20,H1 H3 H4 H5 H8 H11 H12,1716,0.0105616666667,0.85
+repeated,7,equidistant,5,1,80,20,H1 H3 H5 H7 H9 H11 H13,1716,0.0158897435897,0.6
+repeated,7,pca_leverage,5,1,80,20,H5 H6 H7 H8 H9 H10 H11,1716,0.0453670512821,0.45
+repeated,7,section_q95,5,1,80,20,H1 H4 H5 H8 H9 H10 H12,1716,0.007735,0.85
+repeated,7,peak_frequency,5,1,80,20,H1 H3 H4 H5 H8 H9 H12,1716,0.007735,0.85
+repeated,7,optimized_endpoints,5,1,80,20,H1 H4 H5 H8 H11 H12 H13,1716,0.00738333333333,0.8
+repeated,7,optimized,5,1,80,20,H1 H4 H5 H8 H11 H12 H13,1716,0.00738333333333,0.8
+without_sample5,7,equidistant,5,1,79,20,H1 H3 H5 H7 H9 H11 H13,1716,0.0158897435897,0.6
+without_sample5,7,pca_leverage,5,1,79,20,H5 H6 H7 H8 H9 H10 H11,1716,0.0453670512821,0.45
+without_sample5,7,section_q95,5,1,79,20,H1 H4 H5 H8 H9 H10 H12,1716,0.007735,0.85
+without_sample5,7,peak_frequency,5,1,79,20,H1 H3 H4 H5 H8 H9 H12,1716,0.007735,0.85
+without_sample5,7,optimized_endpoints,5,1,79,20,H1 H4 H5 H8 H11 H12 H13,1716,0.00738333333333,0.8
+without_sample5,7,optimized,5,1,79,20,H1 H4 H5 H8 H11 H12 H13,1716,0.00738333333333,0.8
+repeated,7,equidistant,5,2,80,20,H1 H3 H5 H7 H9 H11 H13,1716,0.0339862820513,0.4
+repeated,7,pca_leverage,5,2,80,20,H4 H6 H7 H8 H9 H10 H11,1716,0.0305392307692,0.6
+repeated,7,section_q95,5,2,80,20,H1 H5 H7 H8 H11 H12 H13,1716,0.01665,0.75
+repeated,7,peak_frequency,5,2,80,20,H1 H3 H4 H5 H8 H9 H12,1716,0.0155007692308,0.7
+repeated,7,optimized_endpoints,5,2,80,20,H1 H3 H4 H5 H8 H12 H13,1716,0.00893076923077,0.75
+repeated,7,optimized,5,2,80,20,H1 H3 H4 H5 H8 H12 H13,1716,0.00893076923077,0.75
+without_sample5,7,equidistant,5,2,79,20,H1 H3 H5 H7 H9 H11 H13,1716,0.0339862820513,0.4
+without_sample5,7,pca_leverage,5,2,79,20,H4 H6 H7 H8 H9 H10 H11,1716,0.0305392307692,0.6
+without_sample5,7,section_q95,5,2,79,20,H1 H5 H7 H8 H11 H12 H13,1716,0.01665,0.75
+without_sample5,7,peak_frequency,5,2,79,20,H1 H3 H4 H5 H8 H9 H12,1716,0.0155007692308,0.7
+without_sample5,7,optimized_endpoints,5,2,79,20,H1 H3 H4 H5 H8 H12 H13,1716,0.00893076923077,0.75
+without_sample5,7,optimized,5,2,79,20,H1 H3 H4 H5 H8 H12 H13,1716,0.00893076923077,0.75
+repeated,7,equidistant,5,3,80,20,H1 H3 H5 H7 H9 H11 H13,1716,0.0214616666667,0.5
+repeated,7,pca_leverage,5,3,80,20,H5 H6 H7 H8 H9 H10 H11,1716,0.0526146153846,0.5
+repeated,7,section_q95,5,3,80,20,H1 H5 H7 H8 H11 H12 H13,1716,0.0149933333333,0.55
+repeated,7,peak_frequency,5,3,80,20,H1 H3 H4 H5 H8 H9 H12,1716,0.004925,0.85
+repeated,7,optimized_endpoints,5,3,80,20,H1 H4 H5 H8 H11 H12 H13,1716,0.0117183333333,0.7
+repeated,7,optimized,5,3,80,20,H1 H4 H5 H8 H11 H12 H13,1716,0.0117183333333,0.7
+without_sample5,7,equidistant,5,3,80,19,H1 H3 H5 H7 H9 H11 H13,1716,0.0225912280702,0.473684210526
+without_sample5,7,pca_leverage,5,3,80,19,H5 H6 H7 H8 H9 H10 H11,1716,0.032387854251,0.526315789474
+without_sample5,7,section_q95,5,3,80,19,H1 H5 H7 H8 H11 H12 H13,1716,0.0157824561404,0.526315789474
+without_sample5,7,peak_frequency,5,3,80,19,H1 H3 H4 H5 H8 H9 H12,1716,0.00518421052632,0.842105263158
+without_sample5,7,optimized_endpoints,5,3,80,19,H1 H4 H5 H8 H11 H12 H13,1716,0.0123350877193,0.684210526316
+without_sample5,7,optimized,5,3,80,19,H1 H4 H5 H8 H11 H12 H13,1716,0.0123350877193,0.684210526316
+repeated,7,equidistant,5,4,80,20,H1 H3 H5 H7 H9 H11 H13,1716,0.0211466666667,0.5
+repeated,7,pca_leverage,5,4,80,20,H6 H7 H8 H9 H10 H11 H13,1716,0.0313741025641,0.55
+repeated,7,section_q95,5,4,80,20,H1 H5 H8 H9 H10 H11 H12,1716,0.0139270512821,0.65
+repeated,7,peak_frequency,5,4,80,20,H1 H4 H5 H8 H9 H10 H12,1716,0.0115820512821,0.7
+repeated,7,optimized_endpoints,5,4,80,20,H1 H4 H5 H8 H10 H12 H13,1716,0.00890705128205,0.75
+repeated,7,optimized,5,4,80,20,H1 H4 H5 H8 H10 H12 H13,1716,0.00890705128205,0.75
+without_sample5,7,equidistant,5,4,79,20,H1 H3 H5 H7 H9 H11 H13,1716,0.0211466666667,0.5
+without_sample5,7,pca_leverage,5,4,79,20,H6 H7 H8 H9 H10 H11 H13,1716,0.0313741025641,0.55
+without_sample5,7,section_q95,5,4,79,20,H1 H5 H8 H9 H10 H11 H12,1716,0.0139270512821,0.65
+without_sample5,7,peak_frequency,5,4,79,20,H1 H4 H5 H8 H9 H10 H12,1716,0.0115820512821,0.7
+without_sample5,7,optimized_endpoints,5,4,79,20,H1 H4 H5 H8 H10 H12 H13,1716,0.00890705128205,0.75
+without_sample5,7,optimized,5,4,79,20,H1 H4 H5 H8 H10 H12 H13,1716,0.00890705128205,0.75
+repeated,7,equidistant,5,5,80,20,H1 H3 H5 H7 H9 H11 H13,1716,0.0288992307692,0.4
+repeated,7,pca_leverage,5,5,80,20,H5 H6 H7 H8 H9 H10 H11,1716,0.0269687179487,0.6
+repeated,7,section_q95,5,5,80,20,H1 H4 H5 H6 H7 H8 H12,1716,0.01079,0.75
+repeated,7,peak_frequency,5,5,80,20,H1 H3 H4 H5 H8 H9 H12,1716,0.007385,0.8
+repeated,7,optimized_endpoints,5,5,80,20,H1 H4 H5 H8 H11 H12 H13,1716,0.00843166666667,0.7
+repeated,7,optimized,5,5,80,20,H1 H4 H5 H8 H11 H12 H13,1716,0.00843166666667,0.7
+without_sample5,7,equidistant,5,5,79,20,H1 H3 H5 H7 H9 H11 H13,1716,0.0288992307692,0.4
+without_sample5,7,pca_leverage,5,5,79,20,H5 H6 H7 H8 H9 H10 H11,1716,0.0269687179487,0.6
+without_sample5,7,section_q95,5,5,79,20,H1 H4 H5 H6 H7 H8 H12,1716,0.01079,0.75
+without_sample5,7,peak_frequency,5,5,79,20,H1 H3 H4 H5 H8 H9 H12,1716,0.007385,0.8
+without_sample5,7,optimized_endpoints,5,5,79,20,H1 H4 H5 H8 H11 H12 H13,1716,0.00843166666667,0.7
+without_sample5,7,optimized,5,5,79,20,H1 H4 H5 H8 H11 H12 H13,1716,0.00843166666667,0.7
+id_blocks,7,equidistant,1,1,80,20,H1 H3 H5 H7 H9 H11 H13,1716,0.0227397435897,0.45
+id_blocks,7,pca_leverage,1,1,80,20,H6 H7 H8 H9 H10 H11 H13,1716,0.0401546153846,0.6
+id_blocks,7,section_q95,1,1,80,20,H1 H4 H5 H8 H9 H10 H12,1716,0.00871166666667,0.75
+id_blocks,7,peak_frequency,1,1,80,20,H1 H3 H4 H5 H8 H9 H12,1716,0.00738666666667,0.85
+id_blocks,7,optimized_endpoints,1,1,80,20,H1 H4 H5 H8 H11 H12 H13,1716,0.00166666666667,0.85
+id_blocks,7,optimized,1,1,80,20,H1 H4 H5 H8 H11 H12 H13,1716,0.00166666666667,0.85
+id_blocks,7,equidistant,1,2,80,20,H1 H3 H5 H7 H9 H11 H13,1716,0.0235012820513,0.4
+id_blocks,7,pca_leverage,1,2,80,20,H5 H6 H7 H8 H9 H10 H11,1716,0.0442407692308,0.55
+id_blocks,7,section_q95,1,2,80,20,H1 H4 H5 H8 H9 H10 H12,1716,0.0045,0.85
+id_blocks,7,peak_frequency,1,2,80,20,H1 H3 H4 H5 H8 H9 H12,1716,0.0045,0.85
+id_blocks,7,optimized_endpoints,1,2,80,20,H1 H4 H5 H8 H11 H12 H13,1716,0.0056,0.8
+id_blocks,7,optimized,1,2,80,20,H1 H4 H5 H8 H11 H12 H13,1716,0.0056,0.8
+id_blocks,7,equidistant,1,3,80,20,H1 H3 H5 H7 H9 H11 H13,1716,0.0172492307692,0.7
+id_blocks,7,pca_leverage,1,3,80,20,H5 H6 H7 H8 H9 H10 H11,1716,0.0540412820513,0.35
+id_blocks,7,section_q95,1,3,80,20,H1 H5 H7 H8 H9 H10 H12,1716,0.0212687179487,0.7
+id_blocks,7,peak_frequency,1,3,80,20,H1 H3 H4 H5 H8 H9 H12,1716,0.0142253846154,0.7
+id_blocks,7,optimized_endpoints,1,3,80,20,H1 H4 H5 H8 H10 H12 H13,1716,0.0106120512821,0.8
+id_blocks,7,optimized,1,3,80,20,H1 H4 H5 H8 H10 H12 H13,1716,0.0106120512821,0.8
+id_blocks,7,equidistant,1,4,80,20,H1 H3 H5 H7 H9 H11 H13,1716,0.0326466666667,0.4
+id_blocks,7,pca_leverage,1,4,80,20,H5 H6 H7 H8 H9 H10 H11,1716,0.01742,0.55
+id_blocks,7,section_q95,1,4,80,20,H1 H4 H5 H7 H8 H9 H12,1716,0.0159057692308,0.65
+id_blocks,7,peak_frequency,1,4,80,20,H1 H3 H4 H5 H8 H9 H12,1716,0.0142403846154,0.75
+id_blocks,7,optimized_endpoints,1,4,80,20,H1 H3 H4 H5 H8 H12 H13,1716,0.0124820512821,0.75
+id_blocks,7,optimized,1,4,80,20,H1 H3 H4 H5 H8 H12 H13,1716,0.0124820512821,0.75
+id_blocks,7,equidistant,1,5,80,20,H1 H3 H5 H7 H9 H11 H13,1716,0.0252466666667,0.45
+id_blocks,7,pca_leverage,1,5,80,20,H4 H6 H7 H8 H9 H10 H11,1716,0.0291935897436,0.7
+id_blocks,7,section_q95,1,5,80,20,H1 H5 H6 H7 H8 H12 H13,1716,0.024905,0.5
+id_blocks,7,peak_frequency,1,5,80,20,H1 H3 H4 H5 H8 H11 H12,1716,0.008895,0.7
+id_blocks,7,optimized_endpoints,1,5,80,20,H1 H4 H5 H8 H11 H12 H13,1716,0.013845,0.65
+id_blocks,7,optimized,1,5,80,20,H1 H4 H5 H8 H11 H12 H13,1716,0.013845,0.65

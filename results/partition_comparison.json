@@ -1,0 +1,7 @@
+{
+  "k": 2,
+  "gmm_cov": "diag",
+  "Kmeans_silhouette": 0.2519101860528738,
+  "GMM_hard_silhouette": 0.25502778617579497,
+  "full_data_cross_method_ARI": 0.6364571092831962
+}

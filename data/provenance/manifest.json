@@ -1,0 +1,21 @@
+{
+  "doi": "10.57760/sciencedb.27122",
+  "version": "V2",
+  "retrieved": "2026-12-10",
+  "file_list_url": "https://www.scidb.cn/api/gin-sdb-filetree/getAllUrl?dataSetId=1ea53dd6bc894eb8b31a115cac203252&type=0&version=V2&global=china",
+  "license": "CC BY-SA 4.0",
+  "files": [
+    {
+      "name": "Measured machining deviation data of aero-engine compressor blades.xlsx",
+      "bytes": 90679,
+      "sha256": "582966efa15c3022ace2309ff114d7d233a2c29a5b42c873b1907616ab5dfec3",
+      "url": "https://download.scidb.cn/download?fileId=e80afeac74d1461064f56bc622cc6538&path=/V2/Measured machining deviation data of aero-engine compressor blades.xlsx&fileName=Measured%20machining%20deviation%20data%20of%20aero-engine%20compressor%20blades.xlsx"
+    },
+    {
+      "name": "Readme.doc",
+      "bytes": 32768,
+      "sha256": "c9fd3cfabe8445e5b3e31a9bedae72fb1c9eef923f5f9599e65ffddafff757d8",
+      "url": "https://download.scidb.cn/download?fileId=41cfc0c575b8c75f0dccfff8f8d72417&path=/V2/Readme.doc&fileName=Readme.doc"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+﻿code,chinese,sheet,header,unit,lower,upper
+RLE,前缘半径偏差,Leading-edge radius deviation,ΔRLE/(mm),mm,-0.13,0.13
+RTE,后缘半径偏差,Trailing-edge radius deviation,ΔRTE/(mm),mm,-0.13,0.13
+TMAX,最大厚度偏差,Maximum thickness deviation,ΔRMax/(mm),mm,-0.2,0.2
+CHORD,弦长偏差,Chord length deviation,Δc/(mm),mm,-0.3,0.3
+PP,压力面型面极差,Pressure profile deviation,ePP/(mm),mm,0,0.2
+SP,吸力面型面极差,Suction profile deviation,eSP/(mm),mm,0,0.2
+ANGLE,安装角偏差,Stagger angle deviation,Δθ/(o),°,-0.5,0.5
