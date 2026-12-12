@@ -1,0 +1,9 @@
+# Keep the checksums of provenance metadata and experiment outputs stable.
+* text=auto eol=lf
+*.json -text
+*.csv -text
+*.xlsx binary
+*.doc binary
+*.png binary
+*.pdf binary
+*.zip binary

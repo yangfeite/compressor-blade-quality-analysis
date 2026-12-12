@@ -1,0 +1,20 @@
+{
+  "original_excel_values_reconciled": 9100,
+  "pca_eigenvalues_checked": 91,
+  "cv_heldout_scores_independently_recomputed": 500,
+  "max_abs_cv_single_loglik_error": 4.999378688808065e-11,
+  "ll91_single_scores_reconstructed": 4000,
+  "ll91_multi_scores_reconstructed": 3960,
+  "masked_targets_reconciled": 45500,
+  "neighbor_regressions_checked": 45500,
+  "conditional_values_checked_by_precision_matrix": 591500,
+  "inspection_gaps_checked": 19710,
+  "five_section_training_optima_checked": 55,
+  "null_simulation_pairs_recounted": 999,
+  "block_targets": 182000,
+  "near_far_predictions": 364000,
+  "root_estimates": 15330,
+  "design_candidates": 70785,
+  "selected_design_test_cases": 7665,
+  "prior_peak_gap_agreements": 4380
+}

@@ -1,0 +1,130 @@
+{
+  "python": "3.13.13",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "versions": {
+    "numpy": "2.4.4",
+    "pandas": "3.0.3",
+    "scipy": "1.18.0",
+    "scikit-learn": "1.8.0",
+    "openpyxl": "3.1.5",
+    "matplotlib": "3.11.0",
+    "requests": "2.34.2",
+    "joblib": "1.5.3",
+    "threadpoolctl": "3.8.0"
+  },
+  "seed": 20261210,
+  "grid_seeds": [
+    20261210,
+    1729,
+    27122
+  ],
+  "primary_r": 4,
+  "sensitivity_r": [
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "components": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "covariance": [
+    "diag",
+    "tied",
+    "full"
+  ],
+  "reg_covar": 0.0001,
+  "n_init": 10,
+  "max_iter": 500,
+  "tol": 0.0001,
+  "min_component_hard_and_effective_n": 5,
+  "cv": "5 repeats x 5 folds; shuffled blade IDs",
+  "subsamples": "50 pairs x 2 independent draws of 80 blades",
+  "bootstrap_blades": 2000,
+  "column_permutations": 199,
+  "spatial": {
+    "block_widths": [
+      1,
+      3,
+      5,
+      7
+    ],
+    "predictors": 6,
+    "root_omissions": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "inner_folds": 4,
+    "inner_seed_first": 20261410,
+    "ridge_penalties": [
+      0.01,
+      0.1,
+      1.0,
+      10.0,
+      100.0,
+      1000.0,
+      10000.0
+    ],
+    "pcr_ranks": [
+      1,
+      2,
+      4,
+      8,
+      12,
+      16,
+      24,
+      32,
+      48
+    ],
+    "section_design": "5 of 13, train-only selection, test 56 omitted fields",
+    "design_covariance": "Ledoit-Wolf after training standardization"
+  },
+  "extension": {
+    "scaling": [
+      "zscore",
+      "tolerance"
+    ],
+    "rank_rules": [
+      "fixed4",
+      "fixed9",
+      "ev80",
+      "ev90"
+    ],
+    "projection_covariance": "diag",
+    "projection_seed_first": 20261310,
+    "projection_seed_step": 1,
+    "masked_section_count": 13,
+    "masked_rank_rules": [
+      "fixed4",
+      "fixed9",
+      "ev90"
+    ],
+    "calibration_draws": 999,
+    "calibration_seed": 20261214,
+    "two_means_n_init": 30,
+    "quantiles": [
+      0.9,
+      0.95,
+      0.975,
+      0.99
+    ],
+    "budgets": [
+      3,
+      5,
+      7
+    ],
+    "main_budget": 5,
+    "oob_draws": 1000,
+    "oob_seed": 20261215
+  }
+}

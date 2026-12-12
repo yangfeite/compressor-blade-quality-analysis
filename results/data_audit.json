@@ -1,0 +1,16 @@
+{
+  "blades": 100,
+  "sections": 13,
+  "features": 7,
+  "measurements": 9100,
+  "missing": 0,
+  "duplicate_keys": 0,
+  "duplicate_blade_vectors": 0,
+  "constant_fields": 0,
+  "rank_centered_matrix": 91,
+  "all_values_match_four_decimal_grid": true,
+  "outside": 0,
+  "on_limit": 1,
+  "outside_blades": 0,
+  "on_limit_blades": 1
+}
