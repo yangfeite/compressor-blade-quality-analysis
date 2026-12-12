@@ -1,0 +1,11 @@
+{
+  "observed_blades": 100,
+  "held_out_values": 45500,
+  "folds": 25,
+  "max_abs_difference": {
+    "same_feature": 5.032085859113522e-13,
+    "same_section": 5.017652959793395e-13,
+    "ridge": 5.001415948058252e-13,
+    "directions": 4.639483242030451e-13
+  }
+}
