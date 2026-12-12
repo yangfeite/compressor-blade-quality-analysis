@@ -1,0 +1,19 @@
+﻿budget,policy,sections
+3,equidistant,H1 H7 H13
+3,pca_leverage,H7 H9 H10
+3,section_q95,H1 H5 H8
+3,peak_frequency,H1 H8 H12
+3,optimized_endpoints,H1 H8 H13
+3,optimized,H1 H8 H12
+5,equidistant,H1 H4 H7 H10 H13
+5,pca_leverage,H7 H8 H9 H10 H11
+5,section_q95,H1 H5 H8 H11 H12
+5,peak_frequency,H1 H4 H5 H8 H12
+5,optimized_endpoints,H1 H4 H8 H12 H13
+5,optimized,H1 H4 H5 H8 H12
+7,equidistant,H1 H3 H5 H7 H9 H11 H13
+7,pca_leverage,H5 H6 H7 H8 H9 H10 H11
+7,section_q95,H1 H5 H7 H8 H9 H11 H12
+7,peak_frequency,H1 H3 H4 H5 H8 H9 H12
+7,optimized_endpoints,H1 H4 H5 H8 H11 H12 H13
+7,optimized,H1 H4 H5 H8 H11 H12 H13
