@@ -1,0 +1,360 @@
+% !TeX program = xelatex
+\documentclass[UTF8,aspectratio=169,fontset=fandol,10pt]{ctexbeamer}
+\usepackage{graphicx,booktabs}
+\definecolor{Ink}{HTML}{173348}
+\definecolor{Teal}{HTML}{007F79}
+\definecolor{Rust}{HTML}{A54B27}
+\definecolor{Muted}{HTML}{526B76}
+\definecolor{Paper}{HTML}{F5F7F3}
+\graphicspath{{figures/}{../../results/figures/}}
+% 将下一行的 \originaltitlefalse 改成 \originaltitletrue 可按已定摘要题名放映。
+\newif\iforiginaltitle
+\originaltitlefalse
+\iforiginaltitle
+\def\projectname{基于主成分分析与高斯混合模型的航空发动机压气机叶片加工偏差模式识别与质量一致性评价}
+\else
+\def\projectname{航空发动机压气机叶片加工偏差的多变量关联模式识别与质量一致性评价}
+\fi
+\hypersetup{colorlinks=true,urlcolor=Teal,linkcolor=Muted,pdftitle={\projectname},pdfauthor={田孜乐、杨非特}}
+\setbeamertemplate{navigation symbols}{}
+\setbeamercolor{normal text}{fg=Ink,bg=white}
+\setbeamercolor{structure}{fg=Teal}
+\setbeamercolor{frametitle}{fg=Ink}
+\setbeamerfont{frametitle}{size=\fontsize{16}{19},series=\bfseries}
+\setbeamersize{text margin left=8mm,text margin right=8mm}
+\setbeamertemplate{frametitle}{\vspace{2.8mm}\usebeamerfont{frametitle}\insertframetitle\par\vspace{1mm}}
+\setbeamertemplate{footline}{\hspace*{8mm}{\fontsize{7}{8}\selectfont\color{Muted}\insertsectionhead}\hfill{\fontsize{7}{8}\selectfont\color{Muted}\insertframenumber}\hspace*{8mm}\vspace*{2.1mm}}
+\setbeamertemplate{caption}{\insertcaption}
+\newcommand{\smallhead}[1]{\par{\bfseries\color{Teal}#1}\par\vspace{1.2mm}}
+\newcommand{\source}[1]{\par\vspace{1.5mm}{\fontsize{7}{8.5}\selectfont\color{Muted}#1\par}}
+\newcommand{\bigstat}[2]{{\fontsize{23}{27}\selectfont\bfseries\color{Teal}#1}\par\vspace{.8mm}{\small #2}\par}
+\newcommand{\plot}[2]{\includegraphics[width=\linewidth,height=#2,keepaspectratio]{#1}}
+\newcommand{\paperlink}{\href{https://doi.org/10.1038/s41597-026-06846-8}{Gao 等，Scientific Data，2026}}
+\newcommand{\datalink}{\href{https://doi.org/10.57760/sciencedb.27122}{ScienceDB V2}}
+\newcommand{\modelref}{\href{https://doi.org/10.1198/016214502760047131}{Fraley 与 Raftery，2002}}
+\begin{document}
+
+{
+\setbeamercolor{background canvas}{bg=Ink}
+\begin{frame}[plain]
+\vspace*{2mm}
+{\color{white}\large 人工智能与质量管理}\par\vspace{6mm}
+{\fontsize{19}{27}\selectfont\bfseries\color{white}
+\iforiginaltitle
+基于主成分分析与高斯混合模型的\\
+航空发动机压气机叶片加工偏差\\
+模式识别与质量一致性评价
+\else
+航空发动机压气机叶片加工偏差的\\
+多变量关联模式识别与质量一致性评价
+\fi\par}
+\vspace{7mm}
+{\color{white}\large 田孜乐\quad 杨非特}\par\vspace{1.5mm}
+{\color{white}\small 清华大学\qquad 2026 年秋季学期}
+\note{从一片触及公差下限的叶片出发。它的相邻截面也接近下限，再远一个截面的读数却已接近零。我们从整体变化方向、局部信息和复核次序三方面解释这一现象。}
+\end{frame}
+}
+
+\section{问题描述、研究动机与目标}
+\begin{frame}{一片叶片的 91 个检验量}
+\begin{columns}[T,onlytextwidth]
+\column{.28\linewidth}\bigstat{100}{压气机转子叶片}
+\column{.31\linewidth}\bigstat{13}{每片的等间距叶高截面}
+\column{.32\linewidth}\bigstat{7}{每个截面的几何偏差}
+\end{columns}
+\vspace{5mm}
+五轴数控加工后，研究者以三坐标测量机获取钛合金叶片的截面轮廓，提取半径、厚度、弦长、两侧型面极差及安装角偏差。
+\vspace{3mm}
+\smallhead{质量管理问题}
+哪些几何量共同变化？同一截面的其他指标与邻近截面的同项读数，哪一组更有用？只复核五处时，怎样兼顾整体分布与接近公差限的局部读数？
+\source{数据与测量定义见\paperlink{}及\datalink{}。}
+\note{原始 Excel 有七张表，行都是同样的 100 个 Sample 编号，列是 H1 到 H13。一个截面或一个测量值都不能单独充当一片叶片。}
+\end{frame}
+
+\section{现有做法与现状}
+\begin{frame}{从逐项检验到整片偏差分析}
+\begin{columns}[T,onlytextwidth]
+\column{.47\linewidth}
+\smallhead{按截面核对设计公差}
+Gao 等给出七类公差，用直方图和截面分布描述加工偏差。每项均值、离散程度和限值余量都可直接复核。
+\vspace{3mm}\par
+压力面、吸力面的指标取轮廓偏差的极差，越接近零，偏差跨度越小。
+\column{.47\linewidth}
+\smallhead{保留同片几何量的联系}
+Fan 等已用探索性因子分析研究压气机叶片多类加工误差的联系。
+\vspace{3mm}\par
+本项目固定叶片编号，比较连续共变与离散分组两种解释，并逐项核对降维后仍需关注的公差读数。
+\end{columns}
+\vspace{2mm}
+\source{\paperlink{}，表 1、图 7。\quad \href{https://doi.org/10.1115/1.4066183}{Fan 等，Journal of Manufacturing Science and Engineering，2024}。}
+\note{型面极差的下界零是物理最小值，因此质量解释只统计它距离上限还有多少。其余五项保留偏差符号，在评价余量时考虑两端公差。}
+\end{frame}
+
+\section{采用的方法}
+\begin{frame}{以整片叶片为单位，分三步验证}
+\smallhead{第一步\quad 描述典型共变方向}
+对 91 个字段标准化，采用主成分分析（PCA）提取变化方向，用高斯混合模型（GMM）检验是否需要把叶片分组。
+\par\vspace{3mm}
+\smallhead{第二步\quad 逐项隐藏读数，比较信息来源}
+固定六个输入和线性回归，比较同一指标的近处与远处读数、同一截面的其他指标。再连续隐藏多个截面，考察信息损失。
+\par\vspace{3mm}
+\smallhead{第三步\quad 在相同复核数量下比较选点规则}
+在训练叶片上选出五个截面。对留出叶片，分别考察公差峰值是否被看到、其余 56 项能否准确还原。
+\source{五次重复五折验证，每折训练 80 片、留出 20 片。9,100 个数值已与原始工作簿逐格核对。}
+\note{每片叶片在每轮中仅作一次测试。训练集独立完成标准化、PCA、拟合和选点。五轮评价共享 100 片叶片。分组检验、误差评价与公差判定的指标各有含义。}
+\end{frame}
+
+\section{主要发现与模型表现}
+\begin{frame}{相邻截面的相关方向因指标而异}
+\begin{columns}[c,onlytextwidth]
+\column{.52\linewidth}\centering\plot{correlation.pdf}{.66\paperheight}
+\column{.44\linewidth}
+\smallhead{安装角沿叶高共同波动}
+相邻截面的相关系数中位数为 0.987。叶尖 H13 的厚度与前缘半径也呈正相关（0.829）。
+\vspace{3mm}
+\smallhead{吸力面 H12 出现反向关系}
+H11/H12 与 H12/H13 分别为 $-0.603$、$-0.598$。两对截面的秩相关方向相同。
+\end{columns}
+\source{图与统计量均据\datalink{}中相同编号的 100 片叶片计算。}
+\note{每块矩阵内部按 H1 至 H13 排列。负相关在两对截面中共享一个 H12，优先复核该处的测量定义和原始轮廓。尚无证据将这种局部关系归因于某项切削参数。}
+\end{frame}
+
+\begin{frame}{前四个主成分解释 59.17\% 的标准化方差}
+\begin{columns}[c,onlytextwidth]
+\column{.61\linewidth}\centering\plot{pca_loadings.pdf}{.63\paperheight}
+\column{.35\linewidth}
+\smallhead{PC1 以半径和厚度为主}
+前、后缘半径与最大厚度合计占系数平方的 72.42\%。
+\vspace{3mm}
+\smallhead{PC2 突出安装角}
+安装角占 47.71\%。H6 安装角与 PC2 的相关系数为 0.781。
+\end{columns}
+\source{每张图为单位特征向量系数。全样本保留 80\% 的方差需要 9 维，保留 90\% 需要 17 维。}
+\note{PCA 回答各量怎样共同变化。前四维便于解释，无法覆盖所有局部波动。第一方向在 50 对子样本中夹角余弦绝对值的中位数为 0.990。第三、第四方向的特征值较接近。}
+\end{frame}
+
+\begin{frame}{把两种变化方向换回毫米和角度}
+\centering\plot{physical_modes.pdf}{.54\paperheight}
+\par\vspace{1mm}\raggedright
+沿 PC1 正向移动一个标准差，H10 后缘半径、最大厚度和弦长偏差分别增加 0.0226、0.0181、0.0381 mm。沿 PC2 同样移动，H6 安装角偏差增加 0.0889 度。
+\source{绘制 25 个训练折的反投影中位数。固定其余主成分得分，方向按 H10 后缘半径和 H6 安装角统一。}
+\note{选择正向仅为统一各次拟合的符号。这些量描述连续的几何组合。不能推断调整后缘半径会导致厚度变化。图中 H6 的区间反映不同训练折的变动，不能当作置信区间。}
+\end{frame}
+
+\begin{frame}{增加高斯成分没有提高平均留出表现}
+\centering\plot{gmm_validation.pdf}{.52\paperheight}
+\par\vspace{.5mm}\raggedright
+贝叶斯信息准则（BIC）越低越好。四维下两成分比单高斯高 33.68。25 个训练折均选单高斯，多成分留出对数似然平均低 0.046 nat/片。
+\source{左图为每个 K 下满足规模条件的最佳模型。右图每轮覆盖全部 100 片。}
+\note{单高斯和最佳多成分的每片得分分别为 −10.6432、−10.6892。25 折中有 7 折多成分更高，因此侧重报告小幅的平均差与 BIC 选择方向，不宣称显著性。}
+\end{frame}
+
+\begin{frame}{估计同一项偏差，六个读数从哪里取？}
+\centering\plot{six_inputs.pdf}{.53\paperheight}
+\par\vspace{1mm}\raggedright
+同样使用六个输入和线性回归，最近六处的同项读数对七类指标都更有用。安装角在远处仍有信息，吸力面极差对位置更敏感。
+\source{表中为留出平方误差相对训练均值的百分比降幅。每次隐藏目标读数，三组输入分别建模。}
+\note{安装角用最近六处可降低 99.17\% 的误差，用最远六处仍有 81.09\%，用同一截面的另外六项仅有 1.61\%。最大厚度用其他六项可降低 60.58\%。三个比例分别相对于相同基准，不能相加。}
+\end{frame}
+
+\begin{frame}{连续缺少读数时，叶根和叶尖更难还原}
+\centering\plot{spatial_gaps.pdf}{.54\paperheight}
+\par\vspace{1mm}\raggedright
+连续隐藏三处时，中部的误差降幅为 85.4\%，两端降至 41.6\%。单看叶根 H1 弦长，移除最近的 H2 后，其他六处只能降低 16.7\% 的误差。
+\source{左图每次用最近六处同项读数。右图固定目标 H1，在 H2 至 H8 中逐一移除一处。}
+\note{对每个目标截面单独构造连续缺口，到达边界时保持缺口长度不变。中部 H5 至 H9 始终可以两侧取值。右图移除其他任一处时，误差降幅为 83.49\% 至 87.16\%。剔除触界的 Sample5 后，移除 H2 的降幅仍只有 15.61\%。}
+\end{frame}
+
+\begin{frame}{按公差占用率第 95 百分位，H1 弦长居首}
+\centering\plot{tolerance_use.pdf}{.49\paperheight}
+\par\vspace{1mm}\raggedright
+H1 弦长的第 95 百分位为 74.22\%，其后为 H8、H5 吸力面极差。逐一删去任意一片，H1 弦长仍居首。改用第 90 百分位后，它排第六。
+\source{对称公差用偏差绝对值除以上限，型面极差直接除以上限。每个格子统计 100 片。}
+\note{H1 弦长的均值为 +0.0167 mm，只看均值难以发现尾部接近公差的问题。前三名并非固定顺序，H8 吸力面进入前三的频率为 61.9\%。}
+\end{frame}
+
+\begin{frame}{触界叶片的四维统计距离排第 11}
+\begin{columns}[c,onlytextwidth]
+\column{.52\linewidth}\centering\plot{blade_scores.pdf}{.59\paperheight}
+\column{.44\linewidth}
+\smallhead{Sample5，叶根 H1 弦长}
+记录为 $-0.3000$ mm，恰好触及下限。全表共一项触界，零项严格越界。
+\vspace{2.5mm}
+\smallhead{四维投影的局限}
+全样本标准化 PCA 的前四维保留 H1 弦长方差的 10.10\%。该片 $T^2$ 排第 11，残差平方和排第 17。
+\end{columns}
+\source{图示前两维得分，颜色表示整片最大公差占用率。排名取 100 片，按数值降序。}
+\note{图仅便于观察前两维。报告的 T² 使用前四维，SPE 为其余方向的残差平方和。边界数值以工作簿公开精度判定，现场判定还要查核原始轮廓与测量不确定度。}
+\end{frame}
+
+\begin{frame}{同一片叶片，H1 触界，H3 已接近零}
+\begin{columns}[T,onlytextwidth]
+\column{.43\linewidth}
+\smallhead{Sample5 弦长偏差实测值}
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{lrr}
+\toprule
+截面 & 偏差（mm） & 公差占用 \\
+\midrule
+H1 & $-0.3000$ & 100.0\% \\
+H2 & $-0.2783$ & 92.8\% \\
+H3 & $-0.0209$ & 7.0\% \\
+H4 & $-0.0320$ & 10.7\% \\
+\bottomrule
+\end{tabular}
+\column{.52\linewidth}
+\smallhead{遮住 H1，比较两组输入}
+用 H2 至 H7 估计，五次结果从 $-0.386$ 至 $-0.374$ mm，均越过下限。
+\par\vspace{3mm}
+改用 H3 至 H8，估计从 $-0.107$ 至 $-0.051$ mm，远离下限。
+\end{columns}
+\par\vspace{4mm}
+\textbf{复核含义}\quad H2 可提供局部线索。判定 H1 余量仍要查核原始读数。
+\source{实测值取自\datalink{}弦长工作表 B7 至 E7。两组估计均使用训练折拟合的六输入线性回归。}
+\note{H1 的实际记录恰好等于公开下限。前一组输入即使整体误差较小，也会把这片叶片估到限外。对不同位置要保留独立的原始量值核验，不能用填补值直接判定合格。}
+\end{frame}
+
+\begin{frame}{同样复核五个截面，如何衡量遗漏？}
+\begin{columns}[T,onlytextwidth]
+\column{.47\linewidth}
+\smallhead{每片的参照值}
+把每项偏差折算成公差占用率。在全部 91 项中，取最高值作为整片峰值。
+\par\vspace{3mm}
+五个截面能看到 35 项。整片峰值减去这 35 项中的最高值，即为低估量。
+\column{.47\linewidth}
+\smallhead{只用训练叶片选点}
+以 H1、H4、H7、H10、H13 为等距参照。另按各截面成为整片峰值的频次排序。
+\par\vspace{3mm}
+穷举 1,287 种组合，按平均低估最小选点。另用收缩协方差估计各组合对其余 56 项的重构误差。
+\end{columns}
+\vspace{4mm}
+\textbf{回测假设}\quad 各截面复核成本相同，每处都核对七项测量。
+\source{参照位置取自\paperlink{}表 3 所用的五个截面。该文用它们描述分布，现场抽检规程未知。}
+\note{这是利用已有完整记录比较人工复核顺序的回顾性情景。各折重新选点，因此留出结果评价选点规则。固定两端版本只在包含 H1 和 H13 的 165 种组合中选择。项目没有缺陷样本可用于测算漏检率。}
+\end{frame}
+
+\begin{frame}{捕捉公差峰值与还原整片测量，需要不同的选点}
+\centering
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{lrrrr}
+\toprule
+五截面规则 & 平均低估 & 最大低估 & 峰值捕捉率 & 未选项误差 \\
+\midrule
+等距参照 & 3.62 & 17.15 & 34.0\% & \textbf{6.14\%} \\
+按峰值频次排序 & 1.78 & 18.27 & 61.6\% & 6.60\% \\
+按平均低估择优 & 1.71 & 19.34 & \textbf{63.6\%} & 6.45\% \\
+增加重构误差约束 & 2.87 & 19.34 & 46.2\% & 6.32\% \\
+\bottomrule
+\end{tabular}
+\par\vspace{3mm}\raggedright
+按平均低估择优，峰值捕捉率提高了 29.6 个百分点。其余 56 项的重构误差却在五轮验证中均高于等距参照。
+\source{低估量以百分点计。未选项误差为归一化均方根误差，各项先除以公差上限。约束只作用于训练估计。}
+\note{观察到的峰值只用实测 35 项。其他 56 项的估计单独评分。新增约束要求训练模型预测的误差不高于等距参照，它在测试时没有保证这一点。累计到每片的五轮平均，峰值择优让 58 片的低估减小、22 片增大、20 片持平，另有 71 片的重构平方误差更大。}
+\end{frame}
+
+\section{结论与讨论}
+\begin{frame}{用连续方向描述共变，按复核目的选择证据}
+\smallhead{偏差模式}
+半径、厚度、弦长常共同变化，安装角沿叶高的关联较强。现有证据不足以将叶片划为离散的工艺类别。
+\par\vspace{3mm}
+\smallhead{人工复核}
+优先核对 H1 弦长与 H2 的配对读数。五截面峰值择优每折都选入 H1、H8、H12，仍可能遗漏 H4 安装角的个别高值。保留完整的公差检查。
+\par\vspace{3mm}
+\smallhead{外部验证}
+用新批次的完整测量记录验证复核顺序，同时记录复核耗时、最大低估和触界个案。当前样本无法估算生产良率或识别工艺原因。
+\note{选择复核顺序之前需说明目标。还原整体测量时保留等距参照，追踪峰值时可比较频次排序和组合择优。现阶段无法据此删减现场检验项目。}
+\end{frame}
+
+\section{数据、文献与 AI 使用说明}
+\begin{frame}{数据和方法的可追溯来源}
+\small
+\smallhead{测量数据及制造背景}
+Gao 等（2026），压气机转子叶片实测加工偏差。%
+\href{https://doi.org/10.1038/s41597-026-06846-8}{Scientific Data 论文}
+\quad \href{https://doi.org/10.57760/sciencedb.27122}{ScienceDB V2 原始数据}\par
+Fan 等（2024），叶片加工误差的因子分析。%
+\href{https://doi.org/10.1115/1.4066183}{Journal of Manufacturing Science and Engineering}\par
+\vspace{3mm}
+\smallhead{统计方法}
+\href{https://doi.org/10.1098/rsta.2015.0202}{Jolliffe 与 Cadima（2016），主成分分析}。\quad
+\href{https://doi.org/10.1198/016214502760047131}{Fraley 与 Raftery（2002），模型聚类}。\par
+\href{https://doi.org/10.1214/aos/1176344136}{Schwarz（1978），模型维数与 BIC}。\par
+\href{https://doi.org/10.1111/1467-9868.00196}{Tipping 与 Bishop（1999），概率 PCA}。\quad
+\href{https://doi.org/10.21105/joss.03054}{Fabisch（2021），高斯混合回归}。\par
+\href{https://doi.org/10.1080/00401706.1993.10485033}{Frank 与 Friedman（1993），回归对照}。\quad
+\href{https://jmlr.org/papers/v9/krause08a.html}{Krause 等（2008），测点选择}。\par
+\vspace{3mm}
+本项目据 V2 原始数据重新整理、计算和绘图，数据与衍生图表采用
+\href{https://creativecommons.org/licenses/by-sa/4.0/}{CC BY-SA 4.0}。
+生成式人工智能参与资料检索、代码编写与执行、结果整理及文字起草。项目组负责研究审定与课堂陈述。
+\note{课程附件包含原始工作簿、校验值、计算脚本与逐折输出，可独立重跑。}
+\end{frame}
+\section{答辩备查}
+\begin{frame}{改变降维方式后，多成分仍未改善平均得分}
+\centering
+\renewcommand{\arraystretch}{1.24}
+\begin{tabular}{lrrrr}
+\toprule
+留出对数密度均差（nat/片） & 固定 4 维 & 固定 9 维 & 保留 80\% & 保留 90\% \\
+\midrule
+各字段标准化 & $-0.054$ & $-0.146$ & $-0.151$ & $-0.206$ \\
+按公差缩放 & $-0.003$ & $-0.130$ & $-0.058$ & $-0.168$ \\
+\bottomrule
+\end{tabular}
+\par\vspace{3mm}\raggedright
+\smallhead{多成分减单高斯，正值表示多成分占优}
+公差缩放的四维模型接近持平，多成分在 25 折中有 14 折得分更高。
+\par\vspace{2mm}
+合并重复设置后，176 组中有 174 组满足比较条件，BIC 均选单高斯。取消成分规模限制后，4 组改选多成分，每组都出现了仅含一片叶片的成分。
+\source{扩展实验只比较对角协方差。维数由训练折确定。两个 80\% 设置各有 24 折可比，其余各有 25 折。}
+\note{原主实验允许三种协方差。扩展实验在训练时用标准差或公差定义字段尺度。加入舍弃方向的残差方差后，统一到 91 维公差坐标评分。同一投影内的残差项在两种模型间抵消。收缩协方差单高斯的平均联合对数密度为 111.73，高于八种投影单高斯中的最高值 97.18。两个缺少可比模型的设置不计作单高斯胜出。}
+\end{frame}
+
+\begin{frame}{划分边界稳定，能否据此认定两类叶片？}
+\centering
+\renewcommand{\arraystretch}{1.45}
+\begin{tabular}{lrrr}
+\toprule
+四维、$K=2$ & 全样本轮廓系数 & 重抽样 ARI 中位数 & ARI 四分位区间 \\
+\midrule
+对角协方差 GMM & 0.255 & 0.220 & [0.075, 0.533] \\
+K-means & 0.252 & 0.937 & [0.877, 1.000] \\
+\bottomrule
+\end{tabular}
+\par\vspace{4mm}\raggedright
+K-means 的分界较稳定。实测组内平方和占比为 0.705，单高斯条件下 999 次模拟的中位数为 0.714，分离程度没有明显超出模拟参照。
+\par\vspace{2mm}
+两成分 GMM 中，34 片的最大后验概率低于 0.80。当前证据不足以确认两个独立工艺群体。
+\source{ARI 为调整兰德指数，取 50 对子样本的共同叶片比较。分离检验经 Holm 校正后的尾概率为 0.444。}
+\note{每份子样本有 80 片。ARI 衡量分组稳定性。另一次检验固定四个得分方向的离散程度，以两组内平方和占比衡量分离，值越小越强。单高斯下的条件模拟只作为参照。白化四维的 Henze--Zirkler 诊断校正后 p 为 0.514。未拒绝参照并不能证明总体正态。}
+\end{frame}
+
+\begin{frame}{遮住整类指标时，跨指标估计能改善多少？}
+\centering
+\renewcommand{\arraystretch}{1.22}
+\begin{tabular}{lr}
+\toprule
+估计方法 & 公差尺度的留出误差降幅 \\
+\midrule
+四维主成分回归 & 21.92\% \\
+训练内选择维数的主成分回归 & 24.78\% \\
+同一截面其他六项的线性回归 & 29.88\% \\
+收缩协方差单高斯 & 31.52\% \\
+训练内选择惩罚强度的岭回归 & 32.88\% \\
+\bottomrule
+\end{tabular}
+\par\vspace{3mm}\raggedright
+测试叶片上同时隐藏目标指标的全部 13 项。岭回归估计最大厚度时，误差降幅为 64.13\%。估计安装角时，降幅只有 7.46\%。
+\source{训练集内用四折验证选择维数或惩罚强度。各任务均未用到测试叶片上的同一指标。}
+\note{这一页与单截面遮蔽属于不同任务。比较的是能否仅凭其余六种几何量恢复一类读数。主成分回归在输入的 78 个字段上重新拟合 PCA。}
+\end{frame}
+
+\begin{frame}{平均低估减少了 1.91 个百分点，最大低估却增加}
+\centering\plot{inspection_comparison.pdf}{.55\paperheight}
+\par\vspace{1mm}\raggedright
+与等距参照相比，穷举法的最大低估从 17.15 增至 19.34 个百分点。Sample53 的 H4 安装角占用率为 87.82\%，漏掉 H4 时只看到 68.48\%。
+\source{每折选五个截面。100 片各留出五次。捕捉整片峰值表示所见峰值与全部 91 项的最高值相同。}
+\note{五截面回测中，穷举组合的捕捉率从等距参照的 34.0\% 提高到 63.6\%。穷举与频次排序的平均低估仅差约 0.07 个百分点。在 1,000 次袋外比较中，穷举相对于频次排序有 460 次更好、219 次持平、321 次更差。H1、H8、H12 每折均入选，完整五点组合仍有变动。}
+\end{frame}
+
+\end{document}
